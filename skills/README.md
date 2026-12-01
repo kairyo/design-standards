@@ -6,6 +6,8 @@
 
 2026-11-25，`adaptive-ui-review` 候选元数据更新至 `0.1.0-draft.3`。电视任务按远距布局与遥控焦点选择该技能，单纯的海报配色评审留在视觉方向审阅。见[技能边界案例](review-cases.md)。完整 TV01–TV12 排查表见[电视设计与排查附页](../templates/tv-design-review.md)。
 
+2026-12-01，`design-direction-review` 候选元数据更新至 `0.1.0-draft.4`。[图标与文字的可选案例](design-direction-review/references/visual-craft.md#什么时候可以用图标替代文字)说明如何判断按钮的动作和对象能否被认出，以及如何核对键盘提示和窄屏大字下的空间代价。
+
 ## 本仓库新增的原创技能
 
 | 入口 | 解决的问题 | 不负责的事 |
