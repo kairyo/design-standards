@@ -6,6 +6,12 @@
 
 On 2026-11-25, the [adaptive review skill](skills/adaptive-ui-review/SKILL.md) moves to `0.1.0-draft.3` and adds safe areas at viewing distance, directional remote focus, activation, Back and focus recovery after list updates. Two [skill selection cases](skills/review-cases.md) cover the scope boundary. Each [source entry S27–S37](references/sources.md#s27) now carries its reading date, scoped-read status and licensing reference. Published Apple change markers and Android page update dates in UTC are identified separately.
 
+## 未发布 · 可编辑性交接与按路径验收 / Unreleased · Editable handoff and entry-path checks
+
+2026-12-01，第 03 章新增[导回 Figma 后的交接模板](templates/figma-editable-handoff.md)，由第二位编辑者改长中文、切换按钮状态、缩窄画板，并核对实例和变量绑定。第 08 章按实际进入路径检查同一长标题。第 04 章分别检查可离线进入的楼层图和展区的实时状态。三项均为按需采用的合成例，Figma 和产品操作保留 `NOT_RUN`。[Issue #27](https://github.com/kairyo/design-standards/issues/27)
+
+On 2026-12-01, chapter 03 adds a [Figma handoff worksheet for reimported designs](templates/figma-editable-handoff.md). A second editor lengthens Chinese text, switches a button state, narrows the frame and checks instance and variable bindings. Chapter 08 checks the same long title via its actual entry paths. Chapter 04 checks access to an offline floor map separately from the exhibit’s live status. All three are conditional synthetic examples. Figma and product actions remain `NOT_RUN`. [Issue #27](https://github.com/kairyo/design-standards/issues/27)
+
 ## 未发布 — Apple TV 与 Android TV 设计及验收 / Unreleased Apple TV and Android TV design and verification
 
 2026-11-25，05、06 章新增两端各自的远距布局、遥控焦点、返回、账户、媒体及商店交付条件。07、08 章补充辅助操作与代表流程的证据要求。[电视设计与排查附页](templates/tv-design-review.md)提供设计交接字段及十二项按功能选用的排查动作。补读 S01、S03 并登记 S27–S37。Android 官方资料对左右定位键的描述有分歧，登记为待核实。合成例保留待执行状态，实际产品和商店结果由采用项目记录。

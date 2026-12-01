@@ -17,7 +17,7 @@ GitHub 协作内容与入口提供中英双语；十章正文、设计记录模�
 | 工作 | 入口 |
 | --- | --- |
 | 明确设计目标、层级与品牌 | [01 原则](docs/01-principles.md)、[02 探索](docs/02-exploration.md) |
-| 组织 Figma、准备实现输入 | [03 Figma 与交接](docs/03-figma-handoff.md) |
+| 组织 Figma、准备实现输入 | [03 Figma 与交接](docs/03-figma-handoff.md)、[导回后的可编辑性交接](templates/figma-editable-handoff.md) |
 | 建立可复用视觉语言 | [04 设计系统](docs/04-design-systems.md) |
 | 处理系统与窗口差异 | [05 Apple](docs/05-apple.md)、[06 Android](docs/06-android.md) |
 | 设计电视应用，排查遥控器、焦点与播放 | [Apple TV（tvOS）](docs/05-apple.md#tvos)、[Android TV](docs/06-android.md#android-tv)、[电视设计与排查附页](templates/tv-design-review.md) |

@@ -17,7 +17,7 @@ This repository supports design planning, handoff, and acceptance for Web/HTML, 
 | Task | Entry point |
 | --- | --- |
 | Define design goals, hierarchy, and brand | [01 Principles](docs/01-principles.md), [02 Exploration](docs/02-exploration.md) |
-| Organize Figma and prepare implementation inputs | [03 Figma and handoff](docs/03-figma-handoff.md) |
+| Organize Figma and prepare implementation inputs | [03 Figma and handoff](docs/03-figma-handoff.md), [Editable handoff after reimport](templates/figma-editable-handoff.md) |
 | Establish a reusable visual language | [04 Design systems](docs/04-design-systems.md) |
 | Handle system and window differences | [05 Apple](docs/05-apple.md), [06 Android](docs/06-android.md) |
 | Design TV apps and verify remote input, focus, and playback | [Apple TV (tvOS)](docs/05-apple.md#tvos), [Android TV](docs/06-android.md#android-tv), [TV design and verification worksheet](templates/tv-design-review.md) |

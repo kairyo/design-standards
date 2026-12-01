@@ -22,6 +22,7 @@ EXPECTED = (
     "docs/10-adoption-maintenance.md", "references/sources.md",
     "templates/design-brief.md", "templates/adoption-record.md",
     "templates/verification-record.md", "templates/tv-design-review.md",
+    "templates/figma-editable-handoff.md",
     "examples/anonymous-cases.md",
     "examples/form-submit-recovery.md", "examples/stepped-form-branch-return.md",
     "examples/figma-variable-theme.md", "templates/landing-page-brief.md",
@@ -89,6 +90,8 @@ ALLOWED_GITHUB_PATHS = {
     "/pbakaus/impeccable/blob/c3bb418ee38ee49a6b999b7752c1368f3123a2bd/LICENSE",
     "/Dammyjay93/interface-design/blob/2f9be3206855bcb2d1d0af262c8bae25cba6658d/.claude/skills/interface-design/SKILL.md",
     "/Dammyjay93/interface-design/blob/2f9be3206855bcb2d1d0af262c8bae25cba6658d/LICENSE",
+    "/cvs-health/ios-swiftui-accessibility-techniques/commit/1b9c129fc4df56a1caaf505b5736ae843c6aa3f4",
+    "/cvs-health/ios-swiftui-accessibility-techniques/blob/1b9c129fc4df56a1caaf505b5736ae843c6aa3f4/LICENSE",
 }
 LINK = re.compile(r"(?<!!)\[[^\]\n]*\]\(([^)\n]+)\)")
 REPOSITORY_GITHUB_PATH = re.compile(
@@ -267,8 +270,8 @@ def main():
             source_ids = set(matches)
             if len(matches) != len(source_ids):
                 errors.append("duplicate source IDs")
-    if source_ids != {f"S{i:02d}" for i in range(1, 38)}:
-        errors.append("source registry must contain S01 through S37")
+    if source_ids != {f"S{i:02d}" for i in range(1, 39)}:
+        errors.append("source registry must contain S01 through S38")
     if errors:
         print("FAIL\n" + "\n".join(errors))
         return 1
