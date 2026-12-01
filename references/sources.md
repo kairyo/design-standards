@@ -322,6 +322,12 @@
 - App Review Guidelines 页脚标明 Last Updated 为 2026-10-16。所读 Screenshot specifications 页面未标示更新日期。
 - 动态网页实际读取于 2026-11-25（`READ_SCOPED`）。本库仅链接并作原创归纳。外部资料适用 Apple 各页条款，见 [Apple 许可说明](../THIRD-PARTY-NOTICES.md#中文)。
 
+## S38
+
+- CVS Health 项目《iOS SwiftUI Accessibility Techniques》关于长导航标题的[回退提交](https://github.com/cvs-health/ios-swiftui-accessibility-techniques/commit/1b9c129fc4df56a1caaf505b5736ae843c6aa3f4)。2026-12-01 读取固定提交 `1b9c129fc4df56a1caaf505b5736ae843c6aa3f4` 的提交说明、`iOSswiftUIa11yTechniques/Documentation/PageTitles.md` 差异和根许可证首部。读取状态为 `READ_SCOPED`。
+- 作者报告，曾在导航根页验证长标题处理，示例经导航链接推入时在 iOS 27.0 模拟器上未奏效，因此撤回该方法。第 08 章据此提出按实际进入路径留证的 `TEAM_RECOMMENDATION`。弹层是本库的合成对照。本库未复现该技术，其在其他环境的适用性仍为 `UNVERIFIED`。
+- 此提交的[根许可证](https://github.com/cvs-health/ios-swiftui-accessibility-techniques/blob/1b9c129fc4df56a1caaf505b5736ae843c6aa3f4/LICENSE)标示 Apache-2.0。本库仅链接并作原创短摘要。具体处理见[第三方资料声明](../THIRD-PARTY-NOTICES.md#中文)。
+
 ## 原创部分与未验证项
 
 探索流程、交接包结构、分层验收、匿名案例、完整表单示例、维护方法和新增审阅技能为本仓库原创团队建议，不声称出自平台官方。表单状态、校验时机、查询/防重复前提及文案是合成项目选择；没有产品或服务实现证据。平台实际 SDK 兼容性、账户功能、技能自动选择、产品质量和方法效果均未由本次文档编写验证；具体项目采用前继续记录为 `UNVERIFIED`。

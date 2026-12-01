@@ -11,6 +11,7 @@
 | Apple Human Interface Guidelines、UIKit、App Store Connect 与 App Review 文档 | 原页面保留 Apple 的版权与使用条款。本仓库只链接和归纳相关内容，没有复制图像、UI Kit、SF Symbols、字体或 SDK 文件。 |
 | Android Developers | Google / 相应贡献者；页面声明内容与代码受其 Content License 约束。本仓库没有转载代码或资源，后续使用须逐项核对。 |
 | Figma Help Center | Figma / 相应权利人；仅链接说明功能，不再分发 Community 文件或商业设计资产。 |
+| CVS Health · iOS SwiftUI Accessibility Techniques | CVS Health 项目及贡献者。S38 固定提交的根许可证标示 Apache-2.0。本库链接该提交，用原创短摘要说明根页和推入页的验证范围，未复制代码或图像。[S38](references/sources.md#s38) |
 | W3C WCAG / WCAG2ICT | W3C；遵守相应文档的版权与使用声明，不把参考摘要当作完整标准。 |
 | Design Tokens Community Group | DTCG 及贡献者；2025.10 报告标明 W3C Community Final Specification Agreement。它不是 W3C Recommendation。 |
 | Material Components for Android | 仓库标明 Apache-2.0；这里只引用维护状态，不携带源码。链接仓库不代表本仓库采用同一许可证。 |
@@ -41,6 +42,7 @@ This repository's CC BY 4.0 / MIT grants cover only the original material licens
 | Apple Human Interface Guidelines, UIKit, App Store Connect and App Review documentation | Apple's copyright and terms apply to the original pages. This repository links to them and provides original summaries. No images, UI Kits, SF Symbols, fonts or SDK files are copied here. |
 | Android Developers | Google / respective contributors; pages state that their content and code are subject to the Content License. This repository reproduces no code or assets; future use requires individual review. |
 | Figma Help Center | Figma / respective rights holders; links and feature explanations only, without redistributing Community files or commercial design assets. |
+| CVS Health · iOS SwiftUI Accessibility Techniques | CVS Health project and contributors. The root license at the commit recorded in S38 identifies Apache-2.0. This repository links to the commit and summarizes the scope of the root and pushed-screen checks in its own words. No code or images are reproduced. [S38](references/sources.md#s38) |
 | W3C WCAG / WCAG2ICT | W3C; retain the applicable document copyright and use statements. Reference summaries are not the complete standards. |
 | Design Tokens Community Group | DTCG and contributors; the 2025.10 report identifies the W3C Community Final Specification Agreement. It is not a W3C Recommendation. |
 | Material Components for Android | The referenced repository identifies Apache-2.0; only its maintenance status is cited, with no source code included. Linking it does not apply its license to this repository. |
