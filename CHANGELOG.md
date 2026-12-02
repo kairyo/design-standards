@@ -6,6 +6,12 @@
 
 On 2026-11-25, the [adaptive review skill](skills/adaptive-ui-review/SKILL.md) moves to `0.1.0-draft.3` and adds safe areas at viewing distance, directional remote focus, activation, Back and focus recovery after list updates. Two [skill selection cases](skills/review-cases.md) cover the scope boundary. Each [source entry S27–S37](references/sources.md#s27) now carries its reading date, scoped-read status and licensing reference. Published Apple change markers and Android page update dates in UTC are identified separately.
 
+## 未发布 · macOS 查阅入口与 Duo 导航案例 / Unreleased · macOS references and Duo navigation case
+
+2026-12-02，第 05 章增加菜单栏、窗口、快捷键和设置四个 [macOS 查阅入口](docs/05-apple.md#macos-桌面控件)。第 08 章用[展览清单案例](docs/08-implementation-acceptance.md#从代码线索复核-duo-导航)区分代码线索、当前窗口中的导航、目的地和返回落点。[视觉方向附页](templates/visual-direction-record.md)新增可选的图形识别提问。产品操作和参与者识别测试均为 `NOT_RUN`。[Issue #29](https://github.com/kairyo/design-standards/issues/29) · [验证记录](reviews/2026-12-02-apple-review.md)
+
+On 2026-12-02, chapter 05 adds four [macOS references](docs/05-apple.md#macos-桌面控件) for the menu bar, windows, shortcuts and settings. Chapter 08 uses a [synthetic exhibition list](docs/08-implementation-acceptance.md#从代码线索复核-duo-导航) to distinguish a source match, the navigation displayed in the current window, its destination and the return path. The [visual worksheet](templates/visual-direction-record.md) adds an optional graphic-recognition question. Product actions and recognition tests with participants are `NOT_RUN`. [Issue #29](https://github.com/kairyo/design-standards/issues/29) · [Verification record](reviews/2026-12-02-apple-review.md)
+
 ## 未发布 · 可编辑性交接与按路径验收 / Unreleased · Editable handoff and entry-path checks
 
 2026-12-01，第 03 章新增[导回 Figma 后的交接模板](templates/figma-editable-handoff.md)，由第二位编辑者改长中文、切换按钮状态、缩窄画板，并核对实例和变量绑定。第 08 章按实际进入路径检查同一长标题。第 04 章分别检查可离线进入的楼层图和展区的实时状态。三项均为按需采用的合成例，Figma 和产品操作保留 `NOT_RUN`。[Issue #27](https://github.com/kairyo/design-standards/issues/27)

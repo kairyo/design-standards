@@ -45,6 +45,7 @@ EXPECTED = (
     "reviews/2026-11-06-form-validation.md",
     "reviews/2026-11-17-navigation-review.md",
     "reviews/2026-11-17-review-scope.md",
+    "reviews/2026-12-02-apple-review.md",
     "reviews/2026-11-06-visual-craft.md",
     "reviews/2026-11-04-repository-review.md",
     "reviews/text-cases/README.md", "reviews/text-cases/inputs.json",
@@ -92,6 +93,10 @@ ALLOWED_GITHUB_PATHS = {
     "/Dammyjay93/interface-design/blob/2f9be3206855bcb2d1d0af262c8bae25cba6658d/LICENSE",
     "/cvs-health/ios-swiftui-accessibility-techniques/commit/1b9c129fc4df56a1caaf505b5736ae843c6aa3f4",
     "/cvs-health/ios-swiftui-accessibility-techniques/blob/1b9c129fc4df56a1caaf505b5736ae843c6aa3f4/LICENSE",
+    "/dickwu/apple-design-skill/blob/ab027f02f51572fcf494cbc182dd26b888a1d2bd/SKILL.md",
+    "/dickwu/apple-design-skill/blob/ab027f02f51572fcf494cbc182dd26b888a1d2bd/references/code-audit.md",
+    "/dickwu/apple-design-skill/blob/ab027f02f51572fcf494cbc182dd26b888a1d2bd/README.md",
+    "/dickwu/apple-design-skill/blob/ab027f02f51572fcf494cbc182dd26b888a1d2bd/LICENSE",
 }
 LINK = re.compile(r"(?<!!)\[[^\]\n]*\]\(([^)\n]+)\)")
 REPOSITORY_GITHUB_PATH = re.compile(
@@ -270,8 +275,8 @@ def main():
             source_ids = set(matches)
             if len(matches) != len(source_ids):
                 errors.append("duplicate source IDs")
-    if source_ids != {f"S{i:02d}" for i in range(1, 39)}:
-        errors.append("source registry must contain S01 through S38")
+    if source_ids != {f"S{i:02d}" for i in range(1, 41)}:
+        errors.append("source registry must contain S01 through S40")
     if errors:
         print("FAIL\n" + "\n".join(errors))
         return 1

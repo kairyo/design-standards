@@ -1,12 +1,23 @@
 # 05 Apple 平台的窗口、iPhone Duo 与 Apple TV
 
-本章涵盖 iPhone、iPad、相关可调整窗口，以及运行在 Apple TV 硬件上的 [tvOS 应用](#tvos)。默认分类为 `TEAM_RECOMMENDATION`，App Store 提交要求另标适用条件。具体 API 可用性需在项目 SDK、最低系统和运行系统上另核对。
+本章涵盖 iPhone、iPad、相关可调整窗口、macOS 桌面控件，以及运行在 Apple TV 硬件上的 [tvOS 应用](#tvos)。默认分类为 `TEAM_RECOMMENDATION`，App Store 提交要求另标适用条件。具体 API 可用性需在项目 SDK、最低系统和运行系统上另核对。
 
 ## 普通 iPhone 与 iPad
 
 官方布局指导强调可用空间、横纵 size class、安全区域与布局边距，适应窗口、多任务、文字大小及阅读方向变化。不能只凭设备属于 iPad 就固定双栏，也不能只凭横竖方向判定可用宽高。[S01](../references/sources.md#s01)
 
 团队建议：先保留当前产品目的地、选择语义和标准控件行为，再为可用空间选择内容组织。宽屏增加信息的同时保持阅读顺序；窄屏收起辅助内容时仍留入口。不要把导航 bar 改造成仅视觉相似、但返回/键盘/读屏语义不完整的平行控件。
+
+## macOS 桌面控件
+
+设计或复核 Mac 上的一条任务路径时，按受影响的控件查 Apple 原文。下表右栏是团队建议的检查动作。例如只改了菜单命令，就从该命令及其已有快捷键入手。[来源与读取范围 S39](../references/sources.md#s39)
+
+| 何时查 | Apple HIG | 可以怎样核对 |
+| --- | --- | --- |
+| 菜单栏里有随选择变化的命令 | [The menu bar](https://developer.apple.com/design/human-interface-guidelines/the-menu-bar) | 在合成文本编辑器里，选中文字，再取消选择且保持插入点。打开“编辑”菜单，两次都找得到“拷贝”吗？它是否只在有可复制的内容时可用？ |
+| 一个任务涉及两个窗口 | [Windows](https://developer.apple.com/design/human-interface-guidelines/windows) | 在两份可编辑的文稿间切换，观察哪个窗口显示活动外观，再输入一个字符。字符是否进入预期文稿？若面板也接收键盘输入，单查面板成为活动窗口时的落点。 |
+| 已有命令也能由键盘触发 | [Keyboards](https://developer.apple.com/design/human-interface-guidelines/keyboards) | 每轮先用已知可用的方式把剪贴板设为“旧值”。第一轮从菜单拷贝“杉树”，第二轮用 ⌘C 拷贝“银杏”。每轮粘贴到清空的目标，分别核对是否得到该轮选区。自定义操作占用标准组合时，先查该组合在当前情境的原意。 |
+| 增加一个偏好或视图选项 | [Settings](https://developer.apple.com/design/human-interface-guidelines/settings) | 在提供应用偏好的 Mac 应用里，从应用菜单打开“设置”。若需求只是筛选当前清单，回到清单，检查人能否在受影响的视图调整并看到结果。 |
 
 ## iPhone Duo 的官方指导范围
 

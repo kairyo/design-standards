@@ -27,6 +27,7 @@
 - 版本：页面 Change log 2026-09-09；读取官方 Markdown 的设备结构、Dynamic layouts、Reserved regions、Vertical controls。
 - 补读：2026-11-17 读取当前官方 Markdown 的 Vertical controls，重点为导航顺序、内容区局部操作、标题/符号及背景延展；页面所示 Change log 仍为 2026-09-09。未执行链接中的 API、视频或设备预览。
 - 修订核对：同日按复核意见再次核对标题/符号段的适用限定；同时提供标题和符号的建议针对非纯文本工具栏项，纯文本项不由此被强制增加符号。未扩大来源读取或平台验收范围。
+- 2026-12-02 补读官方 Markdown 的 Vertical controls，核对内屏竖向的例外、Split View 中每个应用的外缘及内容区操作的位置，用于第 08 章的合成判例。原页 Change log 所列日期为 2026-09-09。
 - 平台 / 采用范围：iPhone Duo；05 章的内外屏、系统栏及保留区说明。不是所有系统版本的 API 可用性证明。
 - 分类 / 状态：`TEAM_RECOMMENDATION`，以官方设计指导解释适用场景；`READ_SCOPED`，未做项目运行验收。
 - 许可：页面 Apple 版权与 Terms of Use；未复制图片、UI Kit 或 SDK 文件。
@@ -327,6 +328,21 @@
 - CVS Health 项目《iOS SwiftUI Accessibility Techniques》关于长导航标题的[回退提交](https://github.com/cvs-health/ios-swiftui-accessibility-techniques/commit/1b9c129fc4df56a1caaf505b5736ae843c6aa3f4)。2026-12-01 读取固定提交 `1b9c129fc4df56a1caaf505b5736ae843c6aa3f4` 的提交说明、`iOSswiftUIa11yTechniques/Documentation/PageTitles.md` 差异和根许可证首部。读取状态为 `READ_SCOPED`。
 - 作者报告，曾在导航根页验证长标题处理，示例经导航链接推入时在 iOS 27.0 模拟器上未奏效，因此撤回该方法。第 08 章据此提出按实际进入路径留证的 `TEAM_RECOMMENDATION`。弹层是本库的合成对照。本库未复现该技术，其在其他环境的适用性仍为 `UNVERIFIED`。
 - 此提交的[根许可证](https://github.com/cvs-health/ios-swiftui-accessibility-techniques/blob/1b9c129fc4df56a1caaf505b5736ae843c6aa3f4/LICENSE)标示 Apache-2.0。本库仅链接并作原创短摘要。具体处理见[第三方资料声明](../THIRD-PARTY-NOTICES.md#中文)。
+
+## S39
+
+- Apple Human Interface Guidelines，macOS 桌面控件。2026-12-02 按需读取四个动态页面的官方 Markdown（`READ_SCOPED`）。以下日期为各原页 Change log 的首条日期。
+- [The menu bar](https://developer.apple.com/design/human-interface-guidelines/the-menu-bar)，Best practices 和 App menu，2025-06-09。所读内容包括上下文中不可用的菜单项，以及标准命令的快捷键。
+- [Windows](https://developer.apple.com/design/human-interface-guidelines/windows)，macOS window states，2025-06-09。核对接收输入的活动窗口、主窗口和面板的区别。
+- [Keyboards](https://developer.apple.com/design/human-interface-guidelines/keyboards)，Standard keyboard shortcuts 及定义自定组合的适用场景，2025-06-09。
+- [Settings](https://developer.apple.com/design/human-interface-guidelines/settings)，任务相关选项和 macOS 小节，2024-06-10。核对应用菜单的设置入口、文稿级选项和当前视图内的操作。
+- 第 05 章将上述官方设计建议归为 `TEAM_RECOMMENDATION`。表中的文本编辑与筛选动作由本库编写，项目按受影响功能选用。Apple 保留页面版权，本库仅链接和原创归纳。[第三方资料声明](../THIRD-PARTY-NOTICES.md#中文)
+
+## S40
+
+- Peilin Wu（dickwu），apple-design-skill，固定提交 `ab027f02f51572fcf494cbc182dd26b888a1d2bd`，2026-12-02 定向读取（`READ_SCOPED`）。[审阅技能](https://github.com/dickwu/apple-design-skill/blob/ab027f02f51572fcf494cbc182dd26b888a1d2bd/SKILL.md)提供桌面主题索引和视觉审阅提问，[Code audit](https://github.com/dickwu/apple-design-skill/blob/ab027f02f51572fcf494cbc182dd26b888a1d2bd/references/code-audit.md)的 How to run it 与 iPhone Duo readiness in code 说明如何从代码搜索入手。
+- 采用范围为第 08 章从调用处定位导航的审阅方法（`TEAM_RECOMMENDATION`）。桌面与 Duo 的平台事实分别查 S39 和 S02。展览案例、结果判据和遮住图形的提问是本库原创。该技能给出的框架替换方式、严重程度和美感取舍不作为本库判据。
+- [项目许可说明](https://github.com/dickwu/apple-design-skill/blob/ab027f02f51572fcf494cbc182dd26b888a1d2bd/README.md#origin-and-license)将作者原创技能、精选指南、跨平台说明和脚本列入 [MIT](https://github.com/dickwu/apple-design-skill/blob/ab027f02f51572fcf494cbc182dd26b888a1d2bd/LICENSE)。Apple HIG 正文权利归 Apple。本库只链接与原创归纳。[第三方资料声明](../THIRD-PARTY-NOTICES.md#中文)
 
 ## 原创部分与未验证项
 
