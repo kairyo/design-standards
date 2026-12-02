@@ -19,10 +19,10 @@ This repository supports design planning, handoff, and acceptance for Web/HTML, 
 | Define design goals, hierarchy, and brand | [01 Principles](docs/01-principles.md), [02 Exploration](docs/02-exploration.md) |
 | Organize Figma and prepare implementation inputs | [03 Figma and handoff](docs/03-figma-handoff.md), [Editable handoff after reimport](templates/figma-editable-handoff.md) |
 | Establish a reusable visual language | [04 Design systems](docs/04-design-systems.md) |
-| Handle system and window differences | [05 Apple](docs/05-apple.md), [06 Android](docs/06-android.md) |
+| Handle system and window differences | [05 Apple](docs/05-apple.md), [macOS desktop controls](docs/05-apple.md#macos-桌面控件), [06 Android](docs/06-android.md) |
 | Design TV apps and verify remote input, focus, and playback | [Apple TV (tvOS)](docs/05-apple.md#tvos), [Android TV](docs/06-android.md#android-tv), [TV design and verification worksheet](templates/tv-design-review.md) |
 | Address localization, themes, and accessibility | [07 Inclusive design](docs/07-inclusive-design.md) |
-| Move from design to real-product acceptance | [08 Implementation and acceptance](docs/08-implementation-acceptance.md) |
+| Move from design to real-product acceptance | [08 Implementation and acceptance](docs/08-implementation-acceptance.md), [Trace a Duo navigation report from code to runtime](docs/08-implementation-acceptance.md#从代码线索复核-duo-导航) |
 | Assess source reliability and applicability | [09 Sources and experience](docs/09-reference-library.md), [Source registry](references/sources.md) |
 | Adopt, make exceptions, update, or exit | [10 Adoption and maintenance](docs/10-adoption-maintenance.md) |
 | Review design direction or adaptive interfaces with skills | [Skills and reuse boundaries](skills/README.md), [Boundary cases](skills/review-cases.md) |

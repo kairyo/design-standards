@@ -4,6 +4,12 @@
 
 2026-11-04 许可状态更新：本版本原创文档采用 CC BY 4.0、原创代码采用 MIT，范围和贡献条件见 [许可说明](LICENSE-NOTICE.md)。以下各日期的“许可待定”均保留为历史快照；许可变更不补认全库审阅或产品验收。
 
+## 2026-12-02 · macOS、Duo 与图形识别 / macOS, Duo and graphic recognition
+
+本轮的来源、规范文字判例、检查与未验项见[专项记录](reviews/2026-12-02-apple-review.md)。[Issue #29](https://github.com/kairyo/design-standards/issues/29) 保留来由和审阅进度。
+
+The [scoped record](reviews/2026-12-02-apple-review.md) covers sources, text cases, checks and untested items. [Issue #29](https://github.com/kairyo/design-standards/issues/29) tracks the rationale and review status.
+
 ## 2026-11-25 · 电视技能选择与来源核对 / TV skill selection and source checks
 
 本轮以 `8d74d5e3ec308df1fbe911103569573a8aa35de9` 为基线，审阅 `adaptive-ui-review` 候选 `0.1.0-draft.3`。作者在独立复制的技能文件夹中核对入口、界面元数据、包内链接和许可，并核实八个电视官方入口。逐条对照 [S27–S37](references/sources.md#s27) 的 25 个页面及 14 个 Android 原页更新日期，保留 S33/S34 分歧。两条[合成请求](skills/review-cases.md)用于判读技能边界。宿主自然触发与真机表现留待实际环境验证。
