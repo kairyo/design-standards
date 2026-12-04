@@ -3,7 +3,7 @@ name: design-direction-review
 description: "Review visual hierarchy, aesthetic coherence and design directions for Web or native interfaces using supplied evidence. Use for visual critique or comparing directions, not build-only work, implementation-only requests or a formal accessibility audit."
 license: "CC-BY-4.0; see LICENSE and attribution below."
 metadata:
-  version: "0.1.0-draft.3"
+  version: "0.1.0-draft.4"
   provenance: "Original design-standards workflow; not an official platform skill."
 ---
 
@@ -29,6 +29,8 @@ metadata:
 把发现分成三类：影响任务完成的问题、偏离已批准设计的不一致、可选择的风格建议。不要把个人喜好伪装成官方要求；没有测量依据时，不给出精确对比度、字号合规或“审美提升百分比”。
 
 涉及排版、产品界面密度或局部润色时，按需读 [视觉细化参考](references/visual-craft.md)，把判断落实到具体文字角色、内容组和状态；普通概念讨论不必展开全部检查。方向需要跨轮保留时，记录受众与任务、气质、文字/颜色角色、密度、识别特征、取舍及依据；已有项目记录可承载，不另建平行设计真相源。
+
+审阅按钮是否保留可见文字时，可直接看阅读列表案例。[什么时候可以用图标替代文字](references/visual-craft.md#什么时候可以用图标替代文字)
 
 ## 比较与收敛
 
