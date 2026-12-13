@@ -32,7 +32,7 @@ Issue、分支、PR、状态和双语要求见 [项目管理约定](PROJECT_MANA
 2. 检查分支上全部待公开提交、提交信息与作者元数据；私密内容曾进入历史时，不能仅在最终文件删除后就发布。
 3. 检查正文、示例、文件名、链接、PR 标题/正文中的私人地址、内部项目名、设备标识和真实数据。公开引用只采用登记过的资料来源。
 4. 检查许可与归属，确认没有把“能访问”理解成“能再分发”。
-5. 使用 Python 3.9 或更新版本运行 `python3 tools/check_docs.py`，并运行 `git diff --check`；再人工通读关键章节。
+5. 使用 Python 3.9 或更新版本运行 `python3 -B tools/check_docs.py` 和 `git diff --check`。改动检查器时，在仓库根目录运行 `python3 -B -m unittest discover -s tools`。再人工通读关键章节。
 6. 作者填写自检结果和未完成项，独立审阅者检查事实、适用范围与公开边界，维护者作出合并/发布决定。
 
 技能变更另需检查名称与触发描述、完整文件夹的自包含性、界面元数据和许可状态；可用时运行宿主提供的技能格式校验器。用适用与相邻不适用请求检查决定边界，并标明是作者推演还是实际独立执行。结构检查通过不等于自动选择、跨客户端兼容或审美收益已经验证；不得为了测试擅自安装到用户全局目录或修改消费项目。
@@ -71,7 +71,7 @@ An official page title, link, or search snippet does not establish that its body
 2. Review all commits to be published, their messages, and author metadata. Deleting private content from the final tree is insufficient if it remains in history.
 3. Review text, examples, filenames, links, and PR titles/bodies for private addresses, internal project names, device identifiers, and real data. Cite only registered public sources.
 4. Check licensing and attribution; access does not establish redistribution rights.
-5. Run `python3 tools/check_docs.py` with Python 3.9 or newer, and `git diff --check`; then read the key chapters manually.
+5. Run `python3 -B tools/check_docs.py` with Python 3.9 or newer and run `git diff --check`. For checker changes, run `python3 -B -m unittest discover -s tools` from the repository root. Then review the key sections manually.
 6. The author records self-check results and outstanding work, an independent reviewer checks facts, applicability, and public boundaries, and the maintainer decides merging/release.
 
 For skill changes, also check names and trigger descriptions, complete-folder self-containment, interface metadata, and licensing. Run the host's skill-format validator when available. Check decision boundaries with applicable and adjacent inapplicable requests, distinguishing author walkthroughs from actual independent execution. Structural success does not establish automatic selection, cross-client compatibility, or visual-quality benefit. Testing does not authorize global installation or consumer-project changes.

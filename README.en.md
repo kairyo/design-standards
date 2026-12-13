@@ -2,7 +2,7 @@
 
 [中文](README.md) · [Project management](PROJECT_MANAGEMENT.md) · [Issues](https://github.com/kairyo/design-standards/issues) · [Pull requests](https://github.com/kairyo/design-standards/pulls)
 
-GitHub collaboration content and entry points are bilingual in Chinese and English. The ten chapters, design record templates, examples, skills, and historical evidence remain in Chinese for now. Keep both README versions aligned; translation does not expand claims or authorization.
+Project introductions, usage guides, revision and source notes, release notes and GitHub collaboration use Chinese and English. The ten chapters, task-specific agent requirements, procedures and acceptance criteria have one authoritative text in Chinese. Bilingual guides refer to the same clauses by number or link. Translation does not expand claims or authorization. [Issue #31](https://github.com/kairyo/design-standards/issues/31) tracks the phased update of existing material.
 
 Cross-project, cross-platform design methods and acceptance guidance. The aim is to ground design decisions, trace implementation, and verify quality, without making every product look the same.
 

@@ -2,7 +2,7 @@
 
 [English](README.en.md) · [项目管理](PROJECT_MANAGEMENT.md) · [任务](https://github.com/kairyo/design-standards/issues) · [PR](https://github.com/kairyo/design-standards/pulls)
 
-GitHub 协作内容与入口提供中英双语；十章正文、设计记录模板、示例、技能和历史证据暂保留中文。两个 README 同步维护，翻译不扩大声明或授权。
+项目介绍、使用指南、修订与来源说明、发布说明及 GitHub 协作采用中英双语。十章规范、Agent 专项要求、操作步骤和验收判据只维护一份中文权威正文。双语导读通过编号或链接指向同一条款。翻译不扩大声明或授权。现有材料按 [Issue #31](https://github.com/kairyo/design-standards/issues/31) 分批调整。
 
 跨项目、跨平台的设计方法与验收指南。目标是让设计决定有依据、实现可追溯、质量可验证，而不是让所有产品长得一样。
 

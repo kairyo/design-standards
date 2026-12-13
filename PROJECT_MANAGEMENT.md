@@ -40,9 +40,11 @@
 
 仓库简介、README、Issue/PR 标题与正文、任务状态说明、里程碑、标签描述和协作模板保持中英双语。推荐标题 `type: 中文 / English`，正文可按语言分区或并列表格；提交仍用 Conventional Commits，代码标识和 SHA 无需翻译。
 
-十章正文、设计记录模板、示例、技能和历史证据暂保留中文。两个 README 与新增协作说明同步维护；并行 PR 若新增入口，合并前按最终文件树检查两种语言。
+按用途区分语言。面向读者的项目介绍、使用指南、修订与来源说明、发布说明、评审和状态沟通保留中英双语。两个 README 分开存放，同步维护。并行 PR 如有新增入口，合并前按最终文件树核对两种语言的链接。
 
-翻译保留相同日期、版本、数量、出处、授权和未验证项。历史 PR 可补译并注明历史快照，不改变原结论、合并状态或提交历史。局部独立复核与文字案例通过，不能替代全库复核或真实产品验收。
+十章规范、Agent 专项要求、操作步骤和验收判据只维护一份中文权威正文。模板、示例、技能和复核材料中的双语导读说明用途、适用范围和限制，用编号或链接引用同一处中文条款。保留技术标识、参数、官方引文与许可原文。翻译不改变项目已批准的设计、验收条件或授权范围。
+
+翻译保留相同日期、版本、数量、出处、授权和未验证项。历史材料可补充双语摘要，保留原答、证据、哈希与结论。历史 PR 可补译并注明历史快照，不改变原结论、合并状态或提交历史。局部独立复核与文字案例通过，不能替代全库复核或真实产品验收。
 
 原创文档与代码的许可范围见 [许可说明](LICENSE-NOTICE.md)；贡献条件见 [CONTRIBUTING](CONTRIBUTING.md)。第三方内容单独核对授权，贡献不包含未声明的额外再许可权。疑似敏感资料不复制到公开 Issue。
 
@@ -86,8 +88,10 @@ A dedicated task has at most one `status:*` label; replace it on transition. Umb
 
 Keep the repository description, README, issue/PR titles and bodies, task status notes, milestones, label descriptions, and collaboration templates bilingual. Prefer `type: 中文 / English` titles and language sections or paired tables. Retain Conventional Commits; code identifiers and SHAs need not be translated.
 
-The ten chapters, design record templates, examples, skills, and historical evidence remain in Chinese for now. Keep both README versions and new collaboration guidance aligned. When concurrent PRs add entry points, check both languages against the final tree before merging.
+Language follows purpose. Project introductions, usage guides, revision and source notes, release notes, reviews and status updates stay bilingual. The two READMEs remain separate and are maintained together. When parallel PRs add entry points, check both sets of links against the final tree before merging.
 
-Translations preserve dates, versions, counts, provenance, authorization, and unverified work. Historical PRs may receive translations with a historical-snapshot note; do not alter their conclusions, merge state, or commit history. Scoped independent review and text-case results do not replace repository-wide review or real-product acceptance.
+The ten chapters, task-specific agent requirements, procedures and acceptance criteria have one authoritative text in Chinese. In templates, examples, skills and review materials, bilingual introductions explain purpose, scope and limits and point to the same Chinese clauses by number or link. Preserve technical identifiers, parameters, official quotations and licence text in their original form. Translation leaves approved designs, acceptance criteria and authorization unchanged.
+
+Translations preserve dates, versions, counts, provenance, authorization, and unverified work. Bilingual summaries may supplement historical records while preserving original responses, evidence, hashes and conclusions. Historical PRs may receive translations with a historical-snapshot note; do not alter their conclusions, merge state, or commit history. Scoped independent review and text-case results do not replace repository-wide review or real-product acceptance.
 
 See the [license notice](LICENSE-NOTICE.md) for the scope of original documentation and code, and [CONTRIBUTING](CONTRIBUTING.md) for contribution terms. Check third-party permissions separately; contributions do not include undeclared additional relicensing rights. Never copy suspected sensitive material into public issues.

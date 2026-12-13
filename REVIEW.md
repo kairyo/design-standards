@@ -4,6 +4,28 @@
 
 2026-11-04 许可状态更新：本版本原创文档采用 CC BY 4.0、原创代码采用 MIT，范围和贡献条件见 [许可说明](LICENSE-NOTICE.md)。以下各日期的“许可待定”均保留为历史快照；许可变更不补认全库审阅或产品验收。
 
+## 2026-12-13 · 语言分工第一批 / Language policy, phase 1
+
+[Issue #31](https://github.com/kairyo/design-standards/issues/31) · [独立复核 / Independent review](https://github.com/kairyo/design-standards/issues/31#issuecomment-7666447587) · [锚点复验与候选摘要 / Anchor retest and candidate hashes](https://github.com/kairyo/design-standards/issues/31#issuecomment-7667651473)
+
+基线 / Base `3fc9a57d5abcf46949a8b729fe17423276675129` · Python 3.9.6 · `REVIEW_CANDIDATE`
+
+### 中文
+
+- **入口和判据**。两份 README 各 59 个链接，除语言切换外目标一致。维护要求与五步复跑流程各保留一份中文正文。逐条对照并独立复核了 4 条评级定义、3 条失败条件和 18 条必要判断，25 条含义一致。缺答或中断仍记 `NOT_RUN`，不计入完成数。JSON 键、状态值、题号和顺序、六道题面及执行者可读的 20 份规范材料均未变。
+- **历史证据**。首轮报告只改了两处链接目标，指向与原哈希匹配的英文判据。18 条原判据和对应的 18 处原答引文均可核对。原答、哈希和成绩保留，未复跑或重新评分。新版 `rubric.json` 的 SHA-256 单列于下。
+- **结构与链接**。在内存中逐项注入的 19 个反例均被拒绝，恢复后通过。初版误拒新增的配对 T7，修正后允许扩展，缺少对应判据仍会报错。对同一批 171 处本地章节链接逐个改坏再恢复，补强前的第一批候选检出 145 处，漏掉 5 种写法共 26 处。修订后检出 171/171，两版原始和恢复检查均通过。独立复核发现的代码标识下划线、行内反引号和跨代码强调格式问题已修正并复验。
+- **范围**。`python3 -B tools/check_docs.py` 通过，覆盖 63 个必需文件、52 份 Markdown、534 个内部链接和 40 条来源。`python3 -B -m unittest discover -s tools` 通过 12/12，`git diff --check` 通过。未验证 GitHub 在线渲染、外部锚点、客户端技能选择或实际产品。
+
+### English
+
+- **Entry points and criteria**. Both READMEs have 59 links with matching targets apart from the language switch. The maintenance instructions and five-step rerun procedure each have one authoritative Chinese text. Item-by-item comparison and independent review found equivalent meaning across all 25 entries, covering 4 ratings, 3 failure conditions and 18 required judgments. Missing or interrupted responses remain `NOT_RUN` and excluded from completed counts. JSON keys, status values, case IDs and order, six prompts and all 20 guidance files available to the executor are unchanged.
+- **Historical evidence**. Only two link destinations changed in the first-run report. Both point to the English rubric matching the original hash. All 18 original criteria and 18 corresponding quotations from the answers matched. Answers, hashes and grades are preserved. No cases were rerun or regraded. The revised `rubric.json` SHA-256 is recorded separately below.
+- **Structure and links**. The checker rejected all 19 in-memory negative cases and passed after restoration. The first implementation rejected a matching T7 extension. The fix allows paired extensions while still flagging missing criteria. Breaking and restoring each of the same 171 local section links exposed 26 misses across five forms in the earlier phase 1 candidate, which caught 145. The revised checker caught 171/171. Both versions passed with original and restored links. Fixes for identifier underscores, inline backticks and emphasis spanning code passed targeted retests after independent review.
+- **Scope**. `python3 -B tools/check_docs.py` passed with 63 required files, 52 Markdown documents, 534 internal links and 40 source entries. `python3 -B -m unittest discover -s tools` passed 12/12 and `git diff --check` passed. Live GitHub rendering, external anchors, client skill selection and real products were not tested.
+
+新版判据 / Revised rubric · `reviews/text-cases/rubric.json` · SHA-256 `1d3dac2d55895e5a3443b1c65875bb5b845588f46fac92dbefe3c6d3a51932a3`
+
 ## 2026-12-02 · macOS、Duo 与图形识别 / macOS, Duo and graphic recognition
 
 本轮的来源、规范文字判例、检查与未验项见[专项记录](reviews/2026-12-02-apple-review.md)。[Issue #29](https://github.com/kairyo/design-standards/issues/29) 保留来由和审阅进度。
