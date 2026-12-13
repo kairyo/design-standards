@@ -6,6 +6,12 @@
 
 On 2026-11-25, the [adaptive review skill](skills/adaptive-ui-review/SKILL.md) moves to `0.1.0-draft.3` and adds safe areas at viewing distance, directional remote focus, activation, Back and focus recovery after list updates. Two [skill selection cases](skills/review-cases.md) cover the scope boundary. Each [source entry S27–S37](references/sources.md#s27) now carries its reading date, scoped-read status and licensing reference. Published Apple change markers and Android page update dates in UTC are identified separately.
 
+## 未发布 · 维护与评分规则 / Unreleased · Maintenance and grading rules
+
+2026-12-13，[Issue #31](https://github.com/kairyo/design-standards/issues/31) 第一批统一了语言分工。[维护指令](AGENTS.md)和[复跑步骤](reviews/text-cases/README.md#复跑步骤)各保留一份中文正文。六道题的 4 条评级定义、3 条失败条件和 18 条必要判断改用中文。[首轮记录](reviews/text-cases/2026-11-04-run.md)仍引用当时的英文判据。检查器核对题号、数量、归档链接和本库以 `#` 开头的 Markdown 标题锚点。新增回归测试覆盖中英混排、数字、连字符和同名标题。题面、历史成绩与项目验收条件不变。
+
+On 2026-12-13, phase 1 of [Issue #31](https://github.com/kairyo/design-standards/issues/31) clarified the language policy. The [maintenance instructions](AGENTS.md) and [rerun procedure](reviews/text-cases/README.md#复跑步骤) each have one authoritative Chinese text. The six cases now use Chinese for all 4 rating definitions, 3 failure conditions and 18 required judgments. The [first run](reviews/text-cases/2026-11-04-run.md) links to its original English rubric. The checker verifies case IDs, counts, archived links and local anchors for Markdown headings marked with `#`. New regression tests cover mixed Chinese and English, numbers, hyphens and repeated headings. Prompts, historical scores and project acceptance criteria are unchanged.
+
 ## 未发布 · macOS 查阅入口与 Duo 导航案例 / Unreleased · macOS references and Duo navigation case
 
 2026-12-02，第 05 章增加菜单栏、窗口、快捷键和设置四个 [macOS 查阅入口](docs/05-apple.md#macos-桌面控件)。第 08 章用[展览清单案例](docs/08-implementation-acceptance.md#从代码线索复核-duo-导航)区分代码线索、当前窗口中的导航、目的地和返回落点。[视觉方向附页](templates/visual-direction-record.md)新增可选的图形识别提问。产品操作和参与者识别测试均为 `NOT_RUN`。[Issue #29](https://github.com/kairyo/design-standards/issues/29) · [验证记录](reviews/2026-12-02-apple-review.md)

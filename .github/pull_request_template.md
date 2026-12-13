@@ -7,6 +7,7 @@
 ### 验证
 
 - 文档结构与差异检查：命令、版本、实际结果。
+- 涉及说明或规则时，核对双语事实与限制、指向同一份中文执行条款的引用，以及历史证据是否保留。
 - 与风险相关的案例或对照：方法、结果、证据位置。
 - 独立复核：审阅范围、结果；未进行时写待复核。
 - 未执行、未验证、残留问题与合并前条件：
@@ -26,6 +27,7 @@ Related task: use `Closes #N` only when merging will complete the dedicated task
 ### Validation
 
 - Document structure and diff checks: commands, version, and observed results.
+- For guidance or rule changes, check that both languages convey the same facts and limits, link to the same authoritative Chinese rules and preserve historical evidence.
 - Cases or comparisons relevant to the risk: methods, results, and evidence location.
 - Independent review: scope and result; mark pending if not performed.
 - NOT_RUN, UNVERIFIED, remaining issues, and conditions before merging:

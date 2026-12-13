@@ -4,7 +4,7 @@
 
 本文件只约束此文档仓库的维护，不是供其他项目自动继承的全局配置。设计正文的适用关系见 [README](README.md)；权限和工程工作方式沿用任务及项目已有规则。
 
-Issue、PR、状态与双语要求见 [项目管理约定](PROJECT_MANAGEMENT.md)；仍须遵守当前任务的有效授权和停止点。
+下列三节是本文件的中文权威正文。Issue、PR、状态与语言分工见[项目管理约定](PROJECT_MANAGEMENT.md)。仍须遵守当前任务的有效授权和停止点。
 
 ### 工作范围
 
@@ -30,28 +30,6 @@ Issue、PR、状态与双语要求见 [项目管理约定](PROJECT_MANAGEMENT.md
 
 ## English
 
-This file governs maintenance of this documentation repository only. It is not global configuration for other projects to inherit automatically. See [README](README.en.md) for how the design guidance applies; retain the current task's and project's permission and engineering rules.
+This file applies only to maintenance of this documentation repository. Other projects do not inherit it. The active task and project retain their permissions, engineering rules and stopping points. See the [README](README.en.md) for design guidance and [Project management](PROJECT_MANAGEMENT.md) for collaboration and language policy.
 
-See [Project management](PROJECT_MANAGEMENT.md) for issue, PR, status, and bilingual conventions. Continue to honor the active task's valid authorization and stopping point.
-
-### Scope of work
-
-- Locate relevant chapters and public sources before making scoped changes. Do not reread or rewrite the entire repository for a small edit.
-- Preserve the four claim categories, actual source-reading scope, and unverified status. Team recommendations must not be presented as platform requirements.
-- Publish only original synthesis suitable for public disclosure. Do not rename copied private files or commit internal addresses, identities, data, or assets.
-- Do not install tools or change consumer projects, global rules, or services without separate authorization.
-- Do not prescribe conversation models, accounts, or delegation methods. Reading this repository does not itself authorize starting other agents.
-
-### Commits and review
-
-- Once authorized by the task, use a short-lived `ai/<feature>` or `ai/<type>/<feature>` branch. Do not push directly to main/master or bypass Git safeguards.
-- Use a clear Conventional Commit and PR for a coherent documentation change; do not commit line by line.
-- Self-check first, then obtain independent review. Authors cannot present self-checks as independent approval. Merging and release require corresponding authorization; use squash merging.
-- Stop publication of affected material when sources conflict or disclosure/licensing is unclear, and report it. Unaffected work may continue.
-- Follow the active task's bounded-retry requirements for tool failures. This repository adds no general retry count or polling policy.
-
-### Verification
-
-Run `python3 tools/check_docs.py` with Python 3.9 or newer, and `git diff --check`. The checker covers text structure, internal links, source entry points, and a few disclosure risks. It does not prove factual, copyright, visual, or product-runtime correctness.
-
-Before pushing, manually inspect the complete candidate tree, history to be published, author/email metadata, commit messages, and PR text. When source files, source versions, or adoption scope change, update references and CHANGELOG accordingly. Automatic upstream updates must not replace diff review.
+The authoritative agent instructions are in Chinese under [scope of work](#工作范围), [commits and review](#提交与审阅) and [verification](#验证).

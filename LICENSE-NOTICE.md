@@ -10,7 +10,7 @@
 | --- | --- |
 | 原创文档：根目录说明文件、`docs/`、`references/`、`templates/`、`examples/`、`reviews/`、`.github/` 中的 Markdown 协作模板，以及 `VERSION` 等说明性元数据 | [CC BY 4.0](LICENSE) |
 | `skills/` 中的原创技能文本、引用说明和 `agents/openai.yaml` 界面描述元数据；当前技能包不含程序代码 | CC BY 4.0；每个可单独复制的技能包附带相同许可原文及署名说明 |
-| 原创程序代码：当前为 `tools/check_docs.py`；后续新增代码须明确标注 MIT，并带上对应许可通知 | [MIT](tools/LICENSE) |
+| 原创程序代码包括 `tools/check_docs.py` 和 `tools/test_check_docs.py`。新增代码须明确标注 MIT，并带上对应许可通知 | [MIT](tools/LICENSE) |
 | 外部文档、引文、标准、商标和任何单独标明归属的第三方材料 | 保留原权利与适用条件，见 [第三方资料声明](THIRD-PARTY-NOTICES.md) |
 
 范围按上表划分，不能为同一文件任意选择其中一种许可。标准许可证原文保持原样；本说明和贡献指南不为其追加使用限制。许可证文本本身的权利按该法律文本的声明处理。
@@ -45,7 +45,7 @@ On 2026-11-04, the maintainer selected **CC BY 4.0 for original documentation** 
 | --- | --- |
 | Original documentation: root guidance files, `docs/`, `references/`, `templates/`, `examples/`, `reviews/`, Markdown collaboration templates in `.github/`, and descriptive metadata such as `VERSION` | [CC BY 4.0](LICENSE) |
 | Original skill text, reference notes, and `agents/openai.yaml` interface-description metadata in `skills/`; current skill packages contain no program code | CC BY 4.0; each independently reusable skill package carries the same full license and attribution |
-| Original program code: currently `tools/check_docs.py`; new code must be explicitly marked MIT and carry the corresponding notices | [MIT](tools/LICENSE) |
+| Original code includes `tools/check_docs.py` and `tools/test_check_docs.py`. New code must be explicitly marked MIT and carry the corresponding notices. | [MIT](tools/LICENSE) |
 | External documents, quotations, standards, trademarks, and separately attributed third-party material | Retain their original rights and conditions; see [Third-party notices](THIRD-PARTY-NOTICES.md) |
 
 The table assigns distinct scopes, rather than offering a choice of license for each file. Standard license texts remain unchanged; this notice and the contribution guide add no restrictions on licensed use. Rights in the legal texts themselves follow their respective statements.

@@ -4,10 +4,12 @@
 """Read-only structural checks; not a security or content certification."""
 
 import hashlib
+from html import unescape
 import json
 from pathlib import Path
 import re
 import sys
+import unicodedata
 from urllib.parse import unquote, urlsplit
 
 
@@ -50,7 +52,7 @@ EXPECTED = (
     "reviews/2026-11-04-repository-review.md",
     "reviews/text-cases/README.md", "reviews/text-cases/inputs.json",
     "reviews/text-cases/rubric.json", "reviews/text-cases/2026-11-04-run.md",
-    "tools/check_docs.py",
+    "tools/check_docs.py", "tools/test_check_docs.py",
     "LICENSE", "tools/LICENSE",
     "skills/design-direction-review/LICENSE",
     "skills/adaptive-ui-review/LICENSE",
@@ -67,6 +69,13 @@ LICENSE_REFERENCE_URLS = {
     "https://github.com/kairyo/design-standards",
 }
 SKILL_NAMES = {"design-direction-review", "adaptive-ui-review"}
+# Preserve the original six cases in order. Later cases can have their own criteria.
+BASE_CASE_IDS = [f"T{i}" for i in range(1, 7)]
+# The first run used the English rubric archived in PR #13.
+ARCHIVED_RUBRIC_URL = (
+    "https://github.com/kairyo/design-standards/blob/"
+    "9dfe4618e58fc2d84f97b19f38f52d0928b96bff/reviews/text-cases/rubric.json"
+)
 CASE_GUIDANCE_FILES = {
     name for name in EXPECTED if name.startswith(("docs/", "templates/", "examples/"))
 } | {
@@ -99,6 +108,7 @@ ALLOWED_GITHUB_PATHS = {
     "/dickwu/apple-design-skill/blob/ab027f02f51572fcf494cbc182dd26b888a1d2bd/LICENSE",
 }
 LINK = re.compile(r"(?<!!)\[[^\]\n]*\]\(([^)\n]+)\)")
+CODE_SPAN = re.compile(r"(?<!`)(`+)(?!`)([^\n]*?)(?<!`)\1(?!`)")
 REPOSITORY_GITHUB_PATH = re.compile(
     r"/kairyo/design-standards/(?:issues(?:/\d+)?|pulls|pull/\d+|milestones|milestone/\d+)"
 )
@@ -110,7 +120,7 @@ SECRET = re.compile(r"-----BEGIN (?:RSA |EC |OPENSSH )?PRIVATE KEY-----|gh[pousr
 def check_external_urls(name, content, errors):
     for url in URL.findall(content):
         parsed = urlsplit(url)
-        if url in LICENSE_REFERENCE_URLS:
+        if url in LICENSE_REFERENCE_URLS or url == ARCHIVED_RUBRIC_URL:
             continue
         # Repository tracking links are separate from external source references.
         if (parsed.scheme == "https" and parsed.netloc.lower() == "github.com"
@@ -137,6 +147,11 @@ def unique_json_object(pairs):
 
 def check_text_cases(text_contents, errors):
     """Check fixture correspondence only; never execute or grade responses."""
+    archive = text_contents.get("reviews/text-cases/2026-11-04-run.md", "")
+    links = [target for target in LINK.findall(archive) if target.endswith("rubric.json")]
+    if links != [ARCHIVED_RUBRIC_URL, ARCHIVED_RUBRIC_URL]:
+        errors.append("both first-run rubric links must point to the archived English file")
+
     fixtures = {}
     for name in ("inputs", "rubric"):
         path = f"reviews/text-cases/{name}.json"
@@ -179,12 +194,17 @@ def check_text_cases(text_contents, errors):
             if not isinstance(values, list) or not values or not all(
                     isinstance(value, str) and value.strip() for value in values):
                 errors.append(f"missing case content: {path}: {case['id']}")
+            elif name == "rubric" and case["id"] in BASE_CASE_IDS:
+                if len(values) != 3 or len({v.strip() for v in values}) != 3:
+                    errors.append(f"expected three distinct required judgments: {case['id']}")
         if len(ids) != len(set(ids)):
             errors.append(f"duplicate case IDs: {path}")
         fixture["checked_ids"] = ids
     if set(fixtures) != {"inputs", "rubric"}:
         return
     inputs, rubric = fixtures["inputs"], fixtures["rubric"]
+    if inputs.get("checked_ids", [])[:len(BASE_CASE_IDS)] != BASE_CASE_IDS:
+        errors.append("expected T1 through T6 in order before any additional cases")
     if inputs.get("checked_ids") != rubric.get("checked_ids"):
         errors.append("case inputs and rubric IDs/order differ")
     if not isinstance(inputs.get("instruction"), str) or not inputs["instruction"].strip():
@@ -201,9 +221,95 @@ def check_text_cases(text_contents, errors):
             isinstance(value, str) and value.strip() for value in ratings.values()):
         errors.append("invalid case rating definitions")
     failures = rubric.get("failure_conditions")
-    if not isinstance(failures, list) or not failures or not all(
+    if not isinstance(failures, list) or len(failures) != 3 or not all(
             isinstance(value, str) and value.strip() for value in failures):
-        errors.append("missing case failure conditions")
+        errors.append("expected three nonempty case failure conditions")
+    elif len({v.strip() for v in failures}) != 3:
+        errors.append("duplicate case failure conditions")
+
+
+def markdown_body(content, relative, errors):
+    """Exclude fenced examples from both the heading index and local links."""
+    lines = []
+    closing = None
+    for line in content.splitlines():
+        if closing:
+            if closing.fullmatch(line):
+                closing = None
+            continue
+        # A backtick fence cannot have backticks in its info string.
+        fence = re.match(r"^ {0,3}(`{3,}(?=[^`]*$)|~{3,})", line)
+        if fence:
+            marker = fence[1]
+            closing = re.compile(r" {0,3}%s{%d,}[ \t]*" % (marker[0], len(marker)))
+        else:
+            lines.append(line)
+    if closing:
+        errors.append(f"unbalanced fenced code: {relative}")
+    return "\n".join(lines)
+
+
+def heading_text(title):
+    """Protect code while removing markup that may span a literal identifier."""
+    literals = []
+
+    def reserve(span):
+        literals.append(span[2])
+        return f"\0{len(literals) - 1}\0"
+
+    # NUL cannot occur in rendered Markdown. Keep placeholders inside outer emphasis.
+    title = CODE_SPAN.sub(reserve, title.replace("\0", "\ufffd"))
+    title = re.sub(r"!?\[([^\]]*)\]\([^)]*\)", r"\1", title)
+    title = re.sub(r"(?<!\w)(_{1,2})(.+?)\1(?!\w)", r"\2", title)
+    return re.sub(r"\x00([0-9]+)\x00", lambda m: literals[int(m[1])], unescape(title))
+
+
+def heading_anchors(body):
+    """Index the repository's # through ###### headings in document order."""
+    anchors = set()
+    for match in re.finditer(r"^ {0,3}#{1,6}[ \t]+(.+)$", body, re.M):
+        title = re.sub(r"[ \t]+#+[ \t]*$", "", match[1]).strip()
+        base = "".join(
+            ch for ch in heading_text(title).lower()
+            if ch.isalnum() or ch in " _-" or unicodedata.category(ch).startswith("M")
+        ).replace(" ", "-")
+        anchor = base
+        suffix = 0
+        while anchor in anchors:
+            suffix += 1
+            anchor = f"{base}-{suffix}"
+        anchors.add(anchor)
+    return anchors
+
+
+def check_local_links(documents, errors):
+    anchors = {path: heading_anchors(body) for path, body in documents.items()}
+    link_count = 0
+    for path, body in documents.items():
+        relative = path.relative_to(ROOT)
+        # A code span can be a link label, but its contents are not links.
+        for raw in LINK.findall(CODE_SPAN.sub("code", body)):
+            target = raw.strip("<>")
+            parsed = urlsplit(target)
+            if parsed.scheme:
+                continue
+            link_count += 1
+            destination = (path.parent / unquote(parsed.path)).resolve() if parsed.path else path
+            if not destination.is_relative_to(ROOT) or not destination.is_file():
+                errors.append(f"invalid local target in {relative}: {target}")
+            elif parsed.fragment:
+                fragment = unquote(parsed.fragment)
+                if re.fullmatch(r"s\d{2}", fragment):
+                    if f"## {fragment.upper()}" not in documents.get(destination, "").splitlines():
+                        errors.append(f"missing source anchor in {relative}: {target}")
+                elif destination in anchors and fragment not in anchors[destination]:
+                    errors.append(f"missing section anchor in {relative}: {target}")
+            if (len(relative.parts) >= 3 and relative.parts[0] == "skills"
+                    and relative.parts[1] in SKILL_NAMES):
+                skill_root = ROOT / "skills" / relative.parts[1]
+                if not destination.is_relative_to(skill_root):
+                    errors.append(f"skill-local link escapes package in {relative}: {target}")
+    return link_count
 
 
 def main():
@@ -239,39 +345,20 @@ def main():
             errors.append(f"license text differs from reviewed copy: {name}")
         text_contents[name] = content
     check_text_cases(text_contents, errors)
-    documents = sorted(
-        ROOT / name for name in text_contents if name.endswith(".md")
-    )
-    link_count = 0
+    documents = {
+        ROOT / name: markdown_body(content, name, errors)
+        for name, content in text_contents.items() if name.endswith(".md")
+    }
+    link_count = check_local_links(documents, errors)
     source_ids = set()
-    for path in documents:
+    for path, body in documents.items():
         relative = path.relative_to(ROOT)
         content = text_contents[relative.as_posix()]
         if not content.endswith("\n"):
             errors.append(f"missing final newline: {relative}")
-        if len(re.findall(r"^```", content, re.M)) % 2:
-            errors.append(f"unbalanced fenced code: {relative}")
-        for raw in LINK.findall(content):
-            target = raw.strip("<>")
-            parsed = urlsplit(target)
-            if parsed.scheme:
-                continue
-            link_count += 1
-            destination = (path.parent / unquote(parsed.path)).resolve() if parsed.path else path
-            if not destination.is_relative_to(ROOT) or not destination.is_file():
-                errors.append(f"invalid local target in {relative}: {target}")
-            elif parsed.fragment and re.fullmatch(r"s\d{2}", parsed.fragment):
-                heading = f"## {parsed.fragment.upper()}"
-                if heading not in destination.read_text(encoding="utf-8").splitlines():
-                    errors.append(f"missing source anchor in {relative}: {target}")
-            if (len(relative.parts) >= 3 and relative.parts[0] == "skills"
-                    and relative.parts[1] in SKILL_NAMES):
-                skill_root = ROOT / "skills" / relative.parts[1]
-                if not destination.is_relative_to(skill_root):
-                    errors.append(f"skill-local link escapes package in {relative}: {target}")
         check_external_urls(relative, content, errors)
         if relative.as_posix() == "references/sources.md":
-            matches = re.findall(r"^## (S\d{2})$", content, re.M)
+            matches = re.findall(r"^## (S\d{2})$", body, re.M)
             source_ids = set(matches)
             if len(matches) != len(source_ids):
                 errors.append("duplicate source IDs")
