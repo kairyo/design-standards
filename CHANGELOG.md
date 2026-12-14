@@ -1,5 +1,11 @@
 # 变更记录
 
+## 未发布 · 图标按钮与可见标签 / Unreleased · Icon buttons and visible labels
+
+2026-12-01，视觉方向审阅技能候选版更新至 `0.1.0-draft.4`。新增[合成阅读列表示例](skills/design-direction-review/references/visual-craft.md#什么时候可以用图标替代文字)，用开始与继续阅读两个动作讨论何时保留可见标签，并记录键盘提示及大字布局的取舍。示例引用 2026-11-06 的浏览器实验，首次使用者能否认出动作、真实触屏及读屏表现仍待验证。
+
+On 2026-12-01, the visual direction review skill candidate moves to `0.1.0-draft.4`. A [synthetic reading-list case](skills/design-direction-review/references/visual-craft.md#什么时候可以用图标替代文字) compares starting and resuming an article to show when to keep a visible label. It records trade-offs in keyboard hints and large-text layouts from the 2026-11-06 browser experiment. First-use recognition, physical touch input and screen-reader behavior remain untested.
+
 ## 未发布 — 电视遥控焦点审阅 / Unreleased TV remote focus review
 
 2026-11-25，[自适应审阅技能](skills/adaptive-ui-review/SKILL.md)更新至 `0.1.0-draft.3`，补充远距安全区、遥控器方向焦点、确认与返回，以及列表刷新后的焦点恢复。新增一对[技能选择案例](skills/review-cases.md)。[来源登记 S27–S37](references/sources.md#s27)逐条标明读取日期、范围状态和许可入口，并分别注明 Apple 原页可见的变更标记和 Android 原页的 UTC 更新日期。
