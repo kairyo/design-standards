@@ -2,6 +2,10 @@
 
 设计时用前半页约定屏幕、焦点和遥控行为，交付时从后半页选取与项目有关的动作。方法为 `TEAM_RECOMMENDATION`，具体设备、观看距离、流程和业务预期由项目确定。平台依据见 [05 章 tvOS](../docs/05-apple.md#tvos) 和 [06 章 Android TV](../docs/06-android.md#android-tv)。
 
+[TV01–TV12](#最终排查动作)按功能选用，两端的返回示例均为 `NOT_RUN`。Android TV 左右定位键的来源分歧仍为 `UNVERIFIED`，见 [S33](../references/sources.md#s33) 和 [S34](../references/sources.md#s34)。
+
+**Usage scope** — This `TEAM_RECOMMENDATION` worksheet connects screen layout, focus and remote input to checks for [tvOS](../docs/05-apple.md#tvos) and [Android TV](../docs/06-android.md#android-tv). The project defines devices, viewing distance, flows and expected outcomes and selects applicable [TV01–TV12 checks](#最终排查动作). Both sample return paths are `NOT_RUN`. The conflicting Android TV seek directions in [S33](../references/sources.md#s33) and [S34](../references/sources.md#s34) remain `UNVERIFIED`.
+
 ## 设计与开发交接
 
 | 先约定什么 | 交接中留下什么 |

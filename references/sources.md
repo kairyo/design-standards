@@ -10,6 +10,30 @@
 
 2026-11-04 全库复核的实际读取范围及限制见 [独立内容复核记录](../reviews/2026-11-04-repository-review.md)。该记录不覆盖下列首次读取日期，也不把动态页面追溯认定为旧时点的固定快照。
 
+## 按用途查找 / Find a source by task
+
+编号指向本页的读取记录，末列指向共用的中文正文或案例。分类见[第 09 章](../docs/09-reference-library.md#声明分类如何使用)。`OFFICIAL_REQUIREMENT` 只在 S12、S33、S37 各自列明的条件下适用。`TEAM_RECOMMENDATION`、`PROJECT_CHOICE` 和 `UNVERIFIED` 各按原条目判读。外部资料不随本库许可再分发。
+
+**Reading scope** — Each ID links to its dated record. The last column links to the same Chinese guidance or example for both languages. [Chapter 09](../docs/09-reference-library.md#声明分类如何使用) distinguishes team recommendations (`TEAM_RECOMMENDATION`), project choices (`PROJECT_CHOICE`) and unverified claims (`UNVERIFIED`). Only S12, S33 and S37 identify `OFFICIAL_REQUIREMENT` conditions, each limited to its stated scope. All 40 entries are `READ_SCOPED`. Reading covers only the parts listed, with no implied review of linked pages, videos or attachments, project approval or runtime validation.
+
+**Dates and rights** — First readings were on 2026-10-26 for S01–S16, 2026-11-02 for S17, 2026-11-03 for S18–S21 and 2026-11-05 for S22–S23. Later entries and follow-ups retain their own dates. The TV review on 2026-11-25 covered S01, S03 and S27–S37. It used Apple’s HIG and UIKit Markdown and the App Store submission pages. Android UTC dates indicate source updates. Dynamic pages can change. The [2026-11-04 review](../reviews/2026-11-04-repository-review.md) and [other reviews](../REVIEW.md) have their own scope and do not reset reading dates. The [third-party notices](../THIRD-PARTY-NOTICES.md#english) distinguish original notes from linked material, which retains its own rights.
+
+| 编号 / ID | 用途与限制 | Use and limits | 中文正文与案例 / Guidance and examples |
+| --- | --- | --- | --- |
+| [S01](#s01) [S02](#s02) [S03](#s03) [S24](#s24) [S39](#s39) | Apple 布局、Duo、无障碍、材质与 Mac 控件。S01 采用待复核，S03 的 tvOS 字号限对应角色。适用 Apple 条款。 | Apple guidance on layout, Duo, accessibility, materials and Mac controls. S01 adoption awaits review. S03 tvOS sizes apply only to their text roles. Apple’s terms apply. | [01](../docs/01-principles.md) · [05](../docs/05-apple.md) · [07](../docs/07-inclusive-design.md) · [08](../docs/08-implementation-acceptance.md#从代码线索复核-duo-导航) |
+| [S04](#s04) [S05](#s05) [S06](#s06) [S07](#s07) [S17](#s17) [S23](#s23) | Figma 属性、变量与样式、版本对照、Page 和模式。未检查实际文件、账户或全文再分发许可，功能路线不作承诺。 | Figma properties, variables, styles, version comparisons, pages and modes. Actual files, account access and full-page redistribution rights were not verified. A roadmap does not establish current availability. | [03](../docs/03-figma-handoff.md) · [示例 / Example](../examples/figma-variable-theme.md) |
+| [S08](#s08) [S09](#s09) [S10](#s10) [S11](#s11) | Android 窗口、重排、分栏、姿态、语义和输入。未安装或迁移，库与框架支持另验。各页适用 Content License。 | Android windows, reflow, panes, posture, semantics and input. Library and framework support need separate checks. No installation or migration followed. The Content License applies to each page. | [06](../docs/06-android.md) · [07](../docs/07-inclusive-design.md) |
+| [S12](#s12) [S15](#s15) | W3C 的 Web 符合性条件和非 Web 参考分开看。保留各文档版权和使用规则。 | W3C Web conformance conditions and non-Web guidance have different standing. W3C document rights and terms apply. | [07](../docs/07-inclusive-design.md#wcag-的适用边界) |
+| [S13](#s13) [S19](#s19) | DTCG 格式与 Style Dictionary 来源追踪。前者标示社区规范协议，后者全文再分发许可未核定。 | DTCG format and Style Dictionary traceability. The report names the W3C Community Final Specification Agreement. Full-page redistribution rights for Style Dictionary were not established. | [04](../docs/04-design-systems.md) |
+| [S14](#s14) | Material Components for Android 默认分支未固定。维护模式仅反映 2026-10-26 所见。仓库标示 Apache-2.0，未引入依赖或迁移。 | Material Components for Android showed maintenance mode and Apache-2.0 on 2026-10-26. The branch was unpinned. No dependency or migration followed. | [06 · Views](../docs/06-android.md#依赖状态不是迁移授权) |
+| [S16](#s16) | OpenAI 技能目录与发现机制只作格式参考。未安装或验证客户端。仅链接与原创归纳。 | OpenAI skill structure and discovery inform the format. No installation or testing of client loading, selection or compatibility took place. Links and original notes only. | [技能 / Skills](../skills/README.md#接入更新与回退) |
+| [S18](#s18) [S20](#s20) [S21](#s21) | Web 表单组织、交互与自动检查的边界。Ant Design 根许可 MIT，React Aria 网页转载权未核定，axe-core 标示 MPL-2.0。 | Web form structure, interaction and automated testing limits. Ant Design’s root license is MIT. React Aria page redistribution rights were not established. axe-core indicated MPL-2.0. | [02](../docs/02-exploration.md#按任务选择交互模式) · [07](../docs/07-inclusive-design.md#沿表单提交与纠错路径检查) · [08](../docs/08-implementation-acceptance.md#自动检查之后仍需人工判断) |
+| [S22](#s22) | Elaya 的变量样本与落地页方法。根许可 MIT，另有 Taste 署名及许可说明。 | Elaya’s linked samples and landing-page methods. The MIT root license coexists with separate Taste attribution and terms. | [变量 / Variables](../examples/figma-variable-theme.md) · [落地页 / Landing page](../templates/landing-page-brief.md) |
+| [S25](#s25) [S26](#s26) | 排版、层级、密度和局部润色。未运行、未审计依赖或验证效果。Impeccable 根许可首部标示 Apache-2.0，Interface Design 根许可 MIT。 | Typography, hierarchy, density and local refinement. No execution, dependency audit or effectiveness test. Impeccable’s root license header indicated Apache-2.0. Interface Design’s root license is MIT. | [02](../docs/02-exploration.md#选择后做局部问题驱动的迭代) · [视觉参考 / Visual notes](../skills/design-direction-review/references/visual-craft.md) |
+| [S27](#s27) [S28](#s28) [S29](#s29) [S30](#s30) [S37](#s37) | Apple TV 的观看、焦点、账户与媒体按设备和已接入功能判断。App Store 提交条件另列。适用 Apple 条款。 | Apple TV viewing, focus, account and media advice depends on devices and integrated features. App Store submission conditions are separate. Apple’s terms apply. | [05 · tvOS](../docs/05-apple.md#tvos) · [07](../docs/07-inclusive-design.md#电视端的远距识别与辅助操作) · [TV01–TV12](../templates/tv-design-review.md) |
+| [S31](#s31) [S32](#s32) [S33](#s33) [S34](#s34) [S35](#s35) [S36](#s36) | Android TV 可见区、导航、质量、播放、辅助操作及输入与认证。TalkBack 示例没有项目实测结论。各页适用 Content License。 | Android TV visibility, navigation, quality, playback, accessibility, input and sign-in. TalkBack examples provide no project results. Each page’s Content License applies. | [06 · Android TV](../docs/06-android.md#android-tv) · [07](../docs/07-inclusive-design.md#电视端的远距识别与辅助操作) · [TV01–TV12](../templates/tv-design-review.md) |
+| [S38](#s38) [S40](#s40) | CVS Health 回退记录和 Peilin Wu 的代码查阅方法。前者根许可 Apache-2.0，后者原创部分 MIT，HIG 权利归 Apple。 | CVS Health’s revert and Peilin Wu’s code review method. The former has an Apache-2.0 root license. The latter’s original work uses MIT. Apple retains HIG rights. | [长标题 / Titles](../docs/08-implementation-acceptance.md#从实际进入路径检查长标题) · [Duo](../docs/08-implementation-acceptance.md#从代码线索复核-duo-导航) |
+
 ## S01
 
 - 发布者 / 标题：Apple — Layout。
@@ -31,6 +55,8 @@
 - 平台 / 采用范围：iPhone Duo；05 章的内外屏、系统栏及保留区说明。不是所有系统版本的 API 可用性证明。
 - 分类 / 状态：`TEAM_RECOMMENDATION`，以官方设计指导解释适用场景；`READ_SCOPED`，未做项目运行验收。
 - 许可：页面 Apple 版权与 Terms of Use；未复制图片、UI Kit 或 SDK 文件。
+
+**Scope** — The Duo follow-up on 2026-11-17 covered navigation order, local actions, backgrounds and toolbar labels. The title-and-symbol advice does not require symbols on text-only items. The 2026-12-02 reading distinguished inner-screen portrait from other layouts and each app’s outside edge in Split View. The recorded source change date remained 2026-09-09. Neither API availability nor device behavior was verified.
 
 ## S03
 
@@ -80,6 +106,8 @@
 
 2026-11-04 补核：原页面当前读回支持套餐前提及差异查看用途；席位与文件权限另参照 [Guide to inspecting](https://help.figma.com/hc/en-us/articles/22012921621015-Guide-to-inspecting) 的访问条件段落，说明检查方式取决于套餐、席位及文件权限，付费套餐的 Dev Mode 需 Full 或 Dev 席位。此补核不代表用户账户功能已验证，也不反推历史页面当时的完整内容。
 
+**Scope** — Version comparison is optional evidence. The 2026-11-04 follow-up identified plan, seat and file permissions, including Full or Dev seats for paid-plan Dev Mode. It established no account access, approval or runtime acceptance.
+
 ## S08
 
 - 发布者 / 标题：Google Android Developers — Use window size classes。
@@ -126,6 +154,8 @@
 - 分类 / 状态：`OFFICIAL_REQUIREMENT` 仅限符合性声明的适用条件；`READ_SCOPED`，不声明任何项目达标。
 - 许可：W3C 文档版权与使用规则；无正文镜像。
 
+**Scope** — Only the applicable conditions of a Web WCAG 2.2 conformance claim are normative here. The fixed 2024-12-12 Recommendation was read for section 5, then on 2026-11-03 for 2.4.3, 3.3.1–3.3.3 and 4.1.2–4.1.3. The reading was partial. Error summaries, focus destinations and sample copy remain design choices.
+
 ## S13
 
 - 发布者 / 标题：Design Tokens Community Group — Design Tokens Format Module 2025.10。
@@ -134,6 +164,8 @@
 - 平台 / 采用范围：跨工具 token 交换；04 章仅说明格式用途、状态与数值表达，未实现或认证导出器。
 - 分类 / 状态：`TEAM_RECOMMENDATION`（评估选项）；`READ_SCOPED`。若项目要宣称兼容，规范性条款需另行逐项验证。
 - 许可：来源标注 W3C Community Final Specification Agreement；不是 W3C Recommendation，不复制规范。
+
+**Scope** — The 2025.10 Final Community Group Report is an exchange option without W3C Recommendation status. Format compatibility and exporter behavior were not tested.
 
 ## S14
 
@@ -153,6 +185,8 @@
 - 分类 / 状态：`TEAM_RECOMMENDATION`（可参考来源）；`READ_SCOPED`，未读完逐条适配。
 - 许可：W3C 文档版权与使用规则；不转载正文。
 
+**Scope** — The 2025-12-11 WCAG2ICT Group Note gives non-normative guidance for non-Web software and documents. Only identity, abstract and status were read. No native certification follows.
+
 ## S16
 
 - 发布者 / 标题：OpenAI — Build skills。
@@ -171,6 +205,8 @@
 - 分类 / 状态：用于 `TEAM_RECOMMENDATION` 的官方产品能力依据，不属于 `OFFICIAL_REQUIREMENT`；`READ_SCOPED`。分组、内容包络、换行与增页判断是本仓库原创建议，不冒称官方布局规范。
 - 许可：Figma 资料，全文再分发许可未核定；仅公开链接与原创短摘要，不复制正文、截图或设计资产。
 
+**Scope** — The recorded range of approximately `-130000` to `+130000` per axis on a Figma Page gives no hard clipping threshold or performance guarantee. The reading covered layer moves, coordinates and comments. Edge coordinates and prototype dependencies were not tested. Grouping and decisions about adding pages are team choices.
+
 ## S18
 
 - 发布者 / 标题：Ant Design — 表单页。
@@ -179,6 +215,8 @@
 - 平台 / 采用范围：Web 设计模式参考；02 章与完整表单例借鉴按任务关系比较组织方式、理解输入及反馈的方法。具体候选表、恢复状态及验证计划为原创归纳；不采用固定字段数量、企业后台视觉、组件尺寸或 React 技术栈。
 - 分类 / 状态：`TEAM_RECOMMENDATION` 的外部参考；`READ_SCOPED`，不是平台官方要求或效果验证。
 - 许可：同一提交根 LICENSE 为 MIT；仅链接与原创有限归纳，不复制代码、图片或模板，不由根许可推定外链素材可再分发。
+
+**Scope** — The fixed text informed comparison of single-page, grouped and stepped forms. No linked images were reviewed. Field counts, sizing, admin styling and React are outside the recommendation. The MIT root license does not establish rights to linked assets.
 
 ## S19
 
@@ -189,6 +227,8 @@
 - 分类 / 状态：`TEAM_RECOMMENDATION`；`READ_SCOPED`，没有运行导出器或验证主题加载。
 - 许可：本网页全文再分发许可未核定；仅公开链接与原创短说明，不保存正文镜像或示例代码。
 
+**Scope** — Metadata, aliases, overrides and collisions inform consumer tracing. No merge order or tool is prescribed. Neither exporter compatibility nor theme loading was tested.
+
 ## S20
 
 - 发布者 / 标题：Adobe / React Aria — Quality。
@@ -197,6 +237,8 @@
 - 平台 / 采用范围：Web；07 章采用语义、输入、焦点与通知应和视觉设计一起检查的思路，不假定安装组件库就完成无障碍工作，不把网页属性或其支持矩阵直接推广到原生应用。
 - 分类 / 状态：`TEAM_RECOMMENDATION`；`READ_SCOPED`，不声称任何消费项目已加载或通过验证。
 - 许可：本网页全文再分发许可未核定；仅链接与原创短说明，不复制组件实现或代码样例。
+
+**Scope** — The publisher describes Web compatibility testing. It supplies no project results or native support guarantee. Review covers semantics, input, focus and notifications.
 
 ## S21
 
@@ -207,6 +249,8 @@
 - 分类 / 状态：`TEAM_RECOMMENDATION` 中的工具能力边界依据；`READ_SCOPED`，没有运行扫描。
 - 许可：同一提交 LICENSE 标示 MPL-2.0；未复制源码、规则或原始报告，不将该许可传递成本仓库统一许可。
 
+**Scope** — The `incomplete` result calls for human judgment. `NOT_RUN` and `BLOCKED` are local reporting conventions. No scan or full rule audit took place. There is no coverage guarantee or native validation.
+
 ## S22
 
 - 发布者 / 标题：Elaya — ai-design-skills 中的 figma-designer、landing-page-design。
@@ -215,6 +259,8 @@
 - 平台 / 采用范围：03、04、08 章的合成 Figma 示例及 02 章的可选落地页 brief 附页。主题恢复、断绑对照和本库表格为原创归纳；不采用固定字体/字号、完整色板、组件变体数量、全局 Auto Layout、固定章节数或动效偏好，不宣称方法提高转化率。
 - 分类 / 状态：`TEAM_RECOMMENDATION` 的第三方方法参考；具体数值和业务假设为合成 `PROJECT_CHOICE`。`READ_SCOPED`，不是 Figma 官方要求、安装记录或效果验证。
 - 许可：根文件为 MIT，署名 Copyright (c) 2026 Elaya；landing-page-design 内另保留 Taste 的许可/署名说明。本库只链接并原创归纳，不复制技能正文、表格、模板、代码或资产；不把本库 CC BY 4.0 扩展到这些外部文件，也不由根许可推定外链素材权利。
+
+**Scope** — Both skill texts and the root license were read. Binding samples and landing-page evidence are method references. Values and business assumptions are synthetic `PROJECT_CHOICE` examples. The reading excluded execution and image review. It provides no evidence of conversion gains. The root license does not settle rights to linked assets.
 
 ## S23
 
@@ -225,6 +271,8 @@
 - 分类 / 状态：用于 `TEAM_RECOMMENDATION` 的官方产品能力依据；`READ_SCOPED`，不是 `OFFICIAL_REQUIREMENT` 或产品验收。
 - 许可：Figma 资料，全文再分发许可未核定；仅链接和原创短摘要，不转载正文、截图或设计文件。
 
+**Scope** — The reading covered binding, mode selection, Auto inheritance and mode conflicts, excluding videos and exhaustive property checks. Permissions, library versions and object support require project evidence. No Figma operation, API, import, export or DTCG compatibility was verified.
+
 ## S24
 
 - 发布者 / 标题：Apple — Materials。
@@ -233,6 +281,8 @@
 - 平台 / 采用范围：05 章中导航/控件层与内容层材质的用途、谨慎使用自定义材质，以及不同背景、减少透明度和增强对比度设置下的检查。具体材质参数、控件尺寸、Figma 效果与原生实现的对应关系由项目另验。
 - 分类 / 状态：`TEAM_RECOMMENDATION`，官方设计指导的有限归纳；`READ_SCOPED`，不是统一采用玻璃的要求或产品验收。
 - 许可：页面 Apple 版权与 Terms of Use；仅公开链接和原创短摘要，未复制正文、图片、UI Kit 或 SDK 文件。
+
+**Scope** — The 2026-11-17 reading covered Liquid Glass and the opening of Standard materials. The advice distinguishes controls from content. It neither mandates glass nor establishes Figma-to-native equivalence, SDK behavior or project settings.
 
 ## S25
 
@@ -266,6 +316,8 @@
 - Focus and selection 的 Change log 最新所列日期为 2023-10-24。所读 Remotes 与 UIKit 页面未列 Change log。
 - 动态网页实际读取于 2026-11-25（`READ_SCOPED`）。本库仅链接并作原创归纳。外部资料适用 Apple 各页条款，见 [Apple 许可说明](../THIRD-PARTY-NOTICES.md#中文)。
 
+**Scope** — Focus movement and activation are distinct. UIKit system tabs can select after a pause. Game pause behavior and focus recovery when an item disappears during directional input have their own conditions.
+
 ## S29
 
 - Apple HIG 的 [Managing accounts](https://developer.apple.com/design/human-interface-guidelines/managing-accounts) 与 [Virtual keyboards](https://developer.apple.com/design/human-interface-guidelines/virtual-keyboards)。读取两页的 tvOS 部分，覆盖共享设备上的用户资料、通过其他设备认证、系统键盘与辅助输入。
@@ -286,11 +338,15 @@
 - 06 章及电视附页采用安全区域与背景分开处理的设计方法。Layouts 的原则段举例为左右 48 dp、上下 27 dp。Overscan margins 段的算式又将 27 dp 取整为 24 dp，其后正文举例为左右 58 dp、上下 28 dp。约 5% 用作设计起点，具体边界由项目实测。分类为 `TEAM_RECOMMENDATION`。
 - 动态网页实际读取于 2026-11-25（`READ_SCOPED`）。本库仅链接并作原创归纳。外部资料适用各页的 Content License，见 [Android Developers 许可说明](../THIRD-PARTY-NOTICES.md#中文)。
 
+**Scope** — The margin examples disagree. Layout principles give 48 dp horizontally and 27 dp vertically. The overscan calculation rounds 27 dp to 24 dp, then the text gives 58 dp and 28 dp. About 5% is a starting point. The visible boundary depends on the target TV.
+
 ## S32
 
 - Android Developers 的 [Focus system](https://developer.android.com/design/ui/tv/guides/styles/focus-system)（原页更新 2024-03-21 UTC）、[TV navigation](https://developer.android.com/training/tv/get-started/navigation)（原页更新 2026-10-23 UTC）、[Use Jetpack Compose on Android TV](https://developer.android.com/training/tv/playback/compose)（原页更新 2026-10-28 UTC）及 [Manage TV controllers](https://developer.android.com/training/tv/get-started/controllers)（原页更新 2026-10-26 UTC）。读取焦点反馈、同页与深链返回、Live 标签直达播放及其例外、两种首键路径、Compose 组件的输入特点和控制器重连。
 - 06 章用于方向图、返回落点及已接入 Live 的合作方深链。Compose 作为实现选项，分类为 `TEAM_RECOMMENDATION`。Live 的条件性返回要求与 S33 的 TV-DL 对读。
 - 动态网页实际读取于 2026-11-25（`READ_SCOPED`）。本库仅链接并作原创归纳。外部资料适用各页的 Content License，见 [Android Developers 许可说明](../THIRD-PARTY-NOTICES.md#中文)。
+
+**Scope** — Focus, Back and controller reconnection depend on context. Compose is optional. For partners integrated with Live, the two Back paths depend on the first key pressed. See TV-DL in [S33](#s33).
 
 ## S33
 
@@ -298,11 +354,15 @@
 - 06 章只在对应 Android TV 等级、分发及功能适用时使用 `OFFICIAL_REQUIREMENT`。TV-PC 的左右定位顺序与 S34 有文字分歧，该点单列 `UNVERIFIED`。本库没有进行商店认证。
 - 动态网页实际读取于 2026-11-25（`READ_SCOPED`）。本库仅链接并作原创归纳。外部资料适用各页的 Content License，见 [Android Developers 许可说明](../THIRD-PARTY-NOTICES.md#中文)。
 
+**Scope** — `OFFICIAL_REQUIREMENT` is limited to applicable Android TV tiers, distribution and features. The reading included Tier 3 and Tier 2 TV-4K. TV-PC conflicts with [S34](#s34) on left/right seeking, which remains `UNVERIFIED`. No store certification was performed.
+
 ## S34
 
 - Android Developers 的 [Playback controls on TV](https://developer.android.com/training/tv/playback/controls)（原页更新 2026-10-23 UTC）。读取控制汇总表、播放或暂停、定位和进度预览。
 - 06 章及电视附页分别记录播放器上下文、实际按键及播放位置。汇总表写右键前进、左键回退，S33 的 TV-PC 以相反顺序描述。左右键映射的官方一致性为 `UNVERIFIED`，其余动作按各自适用范围核对。
 - 动态网页实际读取于 2026-11-25（`READ_SCOPED`）。本库仅链接并作原创归纳。外部资料适用各页的 Content License，见 [Android Developers 许可说明](../THIRD-PARTY-NOTICES.md#中文)。
+
+**Scope** — The playback table lists right for forward and left for rewind. TV-PC in [S33](#s33) describes the opposite order. Official agreement on seek direction remains `UNVERIFIED`. Player context, actual keys and observed positions are project evidence. Other actions retain their own scope.
 
 ## S35
 
@@ -316,6 +376,10 @@
 - 06 章及电视附页用于搜索和认证流程。项目需核实所用输入法、设备与登录方式，分类为 `TEAM_RECOMMENDATION`。
 - 动态网页实际读取于 2026-11-25（`READ_SCOPED`）。本库仅链接并作原创归纳。外部资料适用各页的 Content License，见 [Android Developers 许可说明](../THIRD-PARTY-NOTICES.md#中文)。
 
+与 [S33](#s33) 的 TV-PS 同时适用时，兼容性在取得项目证据前仍为 `UNVERIFIED`，见[第 06 章](../docs/06-android.md#输入共享设备与播放)。
+
+**Scope** — The keyboard and sign-in routes depend on the input method and device. Cross-device passkeys have OS, Google services and phone prerequisites. Compatibility with the TV-PS baseline in [S33](#s33) remains `UNVERIFIED` without project evidence. See [chapter 06](../docs/06-android.md#输入共享设备与播放).
+
 ## S37
 
 - Apple 的 [Screenshot specifications](https://developer.apple.com/help/app-store-connect/reference/app-information/screenshot-specifications/)（App Store Connect 的 Apple TV 表）及 [App Review Guidelines](https://developer.apple.com/app-store/review/guidelines/)（2.1、2.3.3、2.4.3）。读取电视截图规格、实际使用画面、含账户功能时的审核访问和演示模式条件，以及遥控器、可选外设和必需手柄的元数据要求。
@@ -323,11 +387,15 @@
 - App Review Guidelines 页脚标明 Last Updated 为 2026-10-16。所读 Screenshot specifications 页面未标示更新日期。
 - 动态网页实际读取于 2026-11-25（`READ_SCOPED`）。本库仅链接并作原创归纳。外部资料适用 Apple 各页条款，见 [Apple 许可说明](../THIRD-PARTY-NOTICES.md#中文)。
 
+**Scope** — `OFFICIAL_REQUIREMENT` applies here only when preparing an App Store submission. The reading covered Apple TV screenshots and guidelines 2.1, 2.3.3 and 2.4.3 on review access, actual use and input hardware. HIG advice is separate. No submission result is claimed.
+
 ## S38
 
 - CVS Health 项目《iOS SwiftUI Accessibility Techniques》关于长导航标题的[回退提交](https://github.com/cvs-health/ios-swiftui-accessibility-techniques/commit/1b9c129fc4df56a1caaf505b5736ae843c6aa3f4)。2026-12-01 读取固定提交 `1b9c129fc4df56a1caaf505b5736ae843c6aa3f4` 的提交说明、`iOSswiftUIa11yTechniques/Documentation/PageTitles.md` 差异和根许可证首部。读取状态为 `READ_SCOPED`。
 - 作者报告，曾在导航根页验证长标题处理，示例经导航链接推入时在 iOS 27.0 模拟器上未奏效，因此撤回该方法。第 08 章据此提出按实际进入路径留证的 `TEAM_RECOMMENDATION`。弹层是本库的合成对照。本库未复现该技术，其在其他环境的适用性仍为 `UNVERIFIED`。
 - 此提交的[根许可证](https://github.com/cvs-health/ios-swiftui-accessibility-techniques/blob/1b9c129fc4df56a1caaf505b5736ae843c6aa3f4/LICENSE)标示 Apache-2.0。本库仅链接并作原创短摘要。具体处理见[第三方资料声明](../THIRD-PARTY-NOTICES.md#中文)。
+
+**Scope** — The 2026-12-01 reading covered a revert. The upstream author reported that a long-title workaround tested at the navigation root failed on a pushed page in the iOS 27.0 simulator. This repository did not reproduce the test. Other environments remain `UNVERIFIED`. The modal comparison is synthetic.
 
 ## S39
 
@@ -338,14 +406,20 @@
 - [Settings](https://developer.apple.com/design/human-interface-guidelines/settings)，任务相关选项和 macOS 小节，2024-06-10。核对应用菜单的设置入口、文稿级选项和当前视图内的操作。
 - 第 05 章将上述官方设计建议归为 `TEAM_RECOMMENDATION`。表中的文本编辑与筛选动作由本库编写，项目按受影响功能选用。Apple 保留页面版权，本库仅链接和原创归纳。[第三方资料声明](../THIRD-PARTY-NOTICES.md#中文)
 
+**Scope** — The 2026-12-02 reading covered Mac menus, window roles, shortcuts and settings. Dates above are page change dates. Editing and filtering are original examples, selected according to the affected features.
+
 ## S40
 
 - Peilin Wu（dickwu），apple-design-skill，固定提交 `ab027f02f51572fcf494cbc182dd26b888a1d2bd`，2026-12-02 定向读取（`READ_SCOPED`）。[审阅技能](https://github.com/dickwu/apple-design-skill/blob/ab027f02f51572fcf494cbc182dd26b888a1d2bd/SKILL.md)提供桌面主题索引和视觉审阅提问，[Code audit](https://github.com/dickwu/apple-design-skill/blob/ab027f02f51572fcf494cbc182dd26b888a1d2bd/references/code-audit.md)的 How to run it 与 iPhone Duo readiness in code 说明如何从代码搜索入手。
 - 采用范围为第 08 章从调用处定位导航的审阅方法（`TEAM_RECOMMENDATION`）。桌面与 Duo 的平台事实分别查 S39 和 S02。展览案例、结果判据和遮住图形的提问是本库原创。该技能给出的框架替换方式、严重程度和美感取舍不作为本库判据。
 - [项目许可说明](https://github.com/dickwu/apple-design-skill/blob/ab027f02f51572fcf494cbc182dd26b888a1d2bd/README.md#origin-and-license)将作者原创技能、精选指南、跨平台说明和脚本列入 [MIT](https://github.com/dickwu/apple-design-skill/blob/ab027f02f51572fcf494cbc182dd26b888a1d2bd/LICENSE)。Apple HIG 正文权利归 Apple。本库只链接与原创归纳。[第三方资料声明](../THIRD-PARTY-NOTICES.md#中文)
 
+**Scope** — The 2026-12-02 reading informed the method for tracing navigation from call sites. [S39](#s39) and [S02](#s02) supply platform guidance. Framework replacements, severity and aesthetic preferences were excluded. The exhibition case, criteria and graphic-masking question are original.
+
 ## 原创部分与未验证项
 
 探索流程、交接包结构、分层验收、匿名案例、完整表单示例、维护方法和新增审阅技能为本仓库原创团队建议，不声称出自平台官方。表单状态、校验时机、查询/防重复前提及文案是合成项目选择；没有产品或服务实现证据。平台实际 SDK 兼容性、账户功能、技能自动选择、产品质量和方法效果均未由本次文档编写验证；具体项目采用前继续记录为 `UNVERIFIED`。
 
 Figma 变量示例与落地页附页依据 S22–S23 作选择性原创归纳；示例数据、文案与检查表没有来自真实项目，不构成实测记录。设计文件验证与营销主张核实仍由实际项目取得证据。
+
+**Original work and open questions** — The exploration, handoff, acceptance, synthetic cases, maintenance methods and review skills are original team recommendations. Form states, validation timing, service assumptions, duplicate prevention and copy are synthetic project choices. SDK compatibility, account capabilities, automatic skill selection, product quality and effectiveness remain `UNVERIFIED` without project evidence. The S22–S23 variable example and landing-page worksheet supply no design-file test or proof of a marketing claim.

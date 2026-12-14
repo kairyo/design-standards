@@ -2,6 +2,10 @@
 
 这是原创合成示例，方法属于 `TEAM_RECOMMENDATION`，字段、步骤、保留期限和焦点落点属于本例的 `PROJECT_CHOICE`。没有真实用户资料或运行证据，全部产品检查为 `NOT_RUN`。它补充 [02 章](../docs/02-exploration.md)、[04 章](../docs/04-design-systems.md)和 [07 章](../docs/07-inclusive-design.md)的分支往返方法，不要求已有单页表单改成分步。
 
+适用于后一步依赖前一步选择的任务。[B01–B06](#4-待执行验收)关注返回改选后的草稿、有效输入、确认与焦点，不以走完步骤证明提交成功。
+
+**Usage scope** — This synthetic `TEAM_RECOMMENDATION` example extends [02 Patterns](../docs/02-exploration.md), [04 Design systems](../docs/04-design-systems.md) and [07 Accessibility](../docs/07-inclusive-design.md) when a later step depends on an earlier choice. Existing single-page forms need no conversion. Fields, steps, retention and focus targets are `PROJECT_CHOICE`. [B01–B06](#4-待执行验收) cover drafts, active inputs, confirmation and focus after a change, all `NOT_RUN` with no real user data or proof of submission.
+
 ## 1. 场景与前提
 
 合成任务是领取一份非敏感资料：第一步选“自取”或“配送”；第二步分别选自取点或填写收件地址；第三步核对并主动提交。第二步依赖第一步，因而本例采用分步；不涉及支付、账号或权限修改。服务结果的确定性与恢复方法另见 [提交与纠错示例](form-submit-recovery.md)，不能因完成步骤就宣布业务成功。

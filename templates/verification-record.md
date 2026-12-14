@@ -4,7 +4,9 @@
 
 使用范围：本模板主要记录具体设计或实现的验证与交付验收。规范维护仅选用与本次规则判断有关的部分，并分别记录“原始执行结果”“规范问题/执行偏差/实际项目验收归属”与“对规范的判断”；不要求为完成文档复核而验收一个完整产品。见[复核范围说明](../reviews/2026-11-17-review-scope.md)。范围调整不改写原始结果，也不放宽下方适用必需子项的父项汇总规则。
 
-Usage scope: this template primarily records verification and delivery acceptance for a specific design or implementation. Standards maintenance uses only the parts relevant to the rule assessment, separately recording the original execution result, ownership as a standards issue/execution deviation/consumer-project acceptance item, and the standards assessment. Completing document review does not require accepting an entire product; see the [review-scope note](../reviews/2026-11-17-review-scope.md). Scope changes neither rewrite original results nor relax the mandatory-subcheck aggregation rule below.
+具体状态及父项汇总见[每项结果](#每项结果)，签收责任见[签收分离](#签收分离)。
+
+**Usage scope** — This `TEAM_RECOMMENDATION` worksheet records authorized verification and delivery acceptance for a specific design or implementation in a controlled project location. The [review scope](../reviews/2026-11-17-review-scope.md) limits standards review to relevant fields, with separate entries for the original result, whether the issue concerns a rule, an execution deviation or project acceptance and the judgment on the guidance. A document review requires no full product sign-off. Changes in scope preserve the original results, [rules for aggregating required subchecks](#每项结果) and [separate sign-offs](#签收分离).
 
 ## 一次验证的上下文
 

@@ -4,6 +4,30 @@
 
 2026-11-04 许可状态更新：本版本原创文档采用 CC BY 4.0、原创代码采用 MIT，范围和贡献条件见 [许可说明](LICENSE-NOTICE.md)。以下各日期的“许可待定”均保留为历史快照；许可变更不补认全库审阅或产品验收。
 
+## 2026-12-14 · 使用与来源说明（第二批） / Usage and source notes, phase 2
+
+[Issue #31](https://github.com/kairyo/design-standards/issues/31) · [分批验收约定 / Agreed checks](https://github.com/kairyo/design-standards/issues/31#issuecomment-7665870834)
+
+基线 / Base `e8aab3cd7839a3fa214ed793de63d052179dcdf7` · Python 3.9.6 · `0.1.0-draft.3` · `REVIEW_CANDIDATE`
+
+### 中文
+
+- **使用与来源**。7 份模板和 6 份示例的中英导读共 45 对链接，目标逐对一致。原操作正文和验收表格逐字节保留。用途索引将 S01–S40 分成 13 组，每条只出现一次。23 条另有范围说明。原始记录中的 68 处网址、读取日期、许可和状态均保留。S33/S34 对左右定位键的分歧仍为 `UNVERIFIED`。
+- **复核与修正**。独立审阅覆盖 19 个文件。审阅者确认两处英文已改正。视觉建议不能证明改动已实施。是否需要委派或独占会话取决于宿主。相邻说明也明确自适应审阅不会自动迁移 SDK、改构建设置或操作设备。作者首次比对仅去掉候选末尾换行，造成误报。保留两端换行后全文比对通过。
+- **检查与恢复**。`python3 -B tools/check_docs.py` 通过，覆盖 63 个必需文件、52 份 Markdown、726 个内部链接和 40 条来源。`python3 -B -m unittest discover -s tools` 通过 12/12，`git diff --check` 通过。用 markdown-it-py 3.0.0 另行解析，核对了全部 726 处链接，含 308 处锚点。逐一改坏新增的 55 个文件链接、82 个章节锚点和 55 个来源锚点，192/192 检出，每次恢复后通过。
+- **隔离对照**。自适应包 9 处、视觉包 13 处内部链接均可在独立副本中解析，两个跨包越界反例均被拒绝。19 份文件的补丁正向应用、反向还原均匹配 63/63 个文件。分别与 PR #25（`33157b1`）和 Issue #26 当时的本地草稿做三方文本对照，各 3 个重叠文件均保留双方新增行。未执行分支合并。
+- **证据边界**。5 份示例的 45 项编号检查保持 `NOT_RUN`。未重跑或重评文字案例，未复查动态上游和外部锚点，未验证 GitHub 在线渲染、客户端技能选择、Figma 或产品行为。
+
+### English
+
+- **Usage and sources**. All 45 pairs of links in the Chinese and English introductions to 7 templates and 6 examples have matching targets. The procedures and acceptance tables remain byte-identical. The 13 groups in the task index cover S01–S40 once each. Of these, 23 entries have additional scope notes. All 68 original URL occurrences, reading dates, license terms and statuses are preserved. The S33/S34 conflict over left and right seeking remains `UNVERIFIED`.
+- **Review and corrections**. Independent review covered 19 files. The reviewer confirmed two English corrections. Visual recommendations do not establish implementation, and the host determines whether delegation or an exclusive session is required. A related clarification explains that adaptive review does not automatically migrate SDKs, change build settings or operate devices. The first author comparison stripped only the candidate’s trailing newline and raised a false alarm. Preserving both final newlines resolved it in the full-text comparison.
+- **Checks and recovery**. `python3 -B tools/check_docs.py` passed with 63 required files, 52 Markdown documents, 726 internal links and 40 sources. `python3 -B -m unittest discover -s tools` passed 12/12 and `git diff --check` passed. A second parse with markdown-it-py 3.0.0 confirmed all 726 links, including 308 fragments. Breaking each new target in turn exposed 192/192 failures across 55 file links, 82 section fragments and 55 source fragments. Each restoration passed.
+- **Isolated comparisons**. All 9 internal links in the adaptive package and 13 in the visual package resolved in isolated copies. The checker rejected both out-of-package controls. Applying and reversing the 19-file patch each reproduced 63/63 files. Separate three-way text comparisons with PR #25 (`33157b1`) and the local Issue #26 draft at the time preserved both sets of added lines in 3 overlapping files each. No branches were merged.
+- **Evidence limits**. The 45 numbered checks in 5 examples remain `NOT_RUN`. Text cases were neither rerun nor regraded. No checks covered live upstream changes, external anchors, live GitHub rendering, client skill selection, Figma or product behavior.
+
+19 份文件的补丁，不含本记录 / 19-file patch excluding `REVIEW.md` · `git diff --no-ext-diff --binary` · SHA-256 `0ba158995d866854f43387a85959b4a63474aee5edc5fab02d624f1b10a9f9ec`
+
 ## 2026-12-13 · 语言分工第一批 / Language policy, phase 1
 
 [Issue #31](https://github.com/kairyo/design-standards/issues/31) · [独立复核 / Independent review](https://github.com/kairyo/design-standards/issues/31#issuecomment-7666447587) · [锚点复验与候选摘要 / Anchor retest and candidate hashes](https://github.com/kairyo/design-standards/issues/31#issuecomment-7667651473)

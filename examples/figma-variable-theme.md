@@ -4,6 +4,10 @@
 
 本例把 [03 章](../docs/03-figma-handoff.md)的实际绑定记录、[04 章](../docs/04-design-systems.md)的来源追踪与 [08 章](../docs/08-implementation-acceptance.md)的证据分层连起来。基础样本随变量变化的组织思路参考 [S22](../references/sources.md#s22)；变量应用、模式继承与冲突的产品能力依据见 [S23](../references/sources.md#s23)。没有采用外部技能的固定字体、完整色板或强制组件数量。
 
+[V01–V07](#5-待执行记录)只涉及所选文件和版本，不能据此确认导出兼容性、代码运行或无障碍符合性。
+
+**Usage scope** — This synthetic handoff connects [03 Binding records](../docs/03-figma-handoff.md), [04 Token sources](../docs/04-design-systems.md) and [08 Evidence](../docs/08-implementation-acceptance.md). The `TEAM_RECOMMENDATION` method draws on [S22](../references/sources.md#s22) for linked samples and [S23](../references/sources.md#s23) for binding, mode inheritance and conflicts. Names, values, modes and objects are `PROJECT_CHOICE`, with no prescribed fonts, palette or component count. No Figma file was created and [V01–V07](#5-待执行记录) remain `NOT_RUN`, with no evidence of export compatibility, runtime behavior or accessibility conformance.
+
 ## 1. 范围与执行前提
 
 任务：检查一张“阅读清单”卡片和一组基础样本，是否使用同一套变量，并在 Light → Dark → Light 往返后保持预定关系。

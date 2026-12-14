@@ -2,6 +2,10 @@
 
 分类：`TEAM_RECOMMENDATION`。记录留在项目获准的位置；真实项目信息不提交到此公共仓库。
 
+按[第 10 章](../docs/10-adoption-maintenance.md#最小采用)记录选用的版本和条款、冲突、例外及回退方式。[合成决定](#合成决定示例)只示范如何记录候选，尚未批准或试用。
+
+**Usage scope** — This `TEAM_RECOMMENDATION` worksheet records the version and clauses a project is considering, conflicts, exceptions and rollback under [chapter 10](../docs/10-adoption-maintenance.md#最小采用). The [sample decision](#合成决定示例) is a candidate with no approval or trial. Completed records belong in an approved project location outside this public repository.
+
 | 字段 | 完成条件 |
 | --- | --- |
 | 来源版本 | 仓库版本号、完整 commit SHA、实际读取日期与章节；不能用 main 代替 SHA |

@@ -2,6 +2,10 @@
 
 以下全部是为本仓库创作的合成输入，不对应真实项目或用户数据。它们用于审阅触发范围和决策边界，不是提示词关键词测试，也不是模型效果评分。
 
+[2026-10-26 的九例](#作者走查--2026-10-26)是作者推演，[2026-11-25 的两例](#2026-11-25--电视列表的焦点与海报配色)是电视场景的预期选择。执行正文见[视觉方向](design-direction-review/SKILL.md)和[自适应界面](adaptive-ui-review/SKILL.md)。[后续实际评估](#后续实际评估)的证据另记。
+
+**Review boundaries** — The [nine cases from 2026-10-26](#作者走查--2026-10-26) are the author’s manual walkthrough of synthetic inputs. They cover missing evidence, approved scope and adjacent requests such as a build-only fix, where neither skill is the default. The [two TV cases from 2026-11-25](#2026-11-25--电视列表的焦点与海报配色) describe expected choices. Lost focus after a refresh belongs to [adaptive review](adaptive-ui-review/SKILL.md), while a poster color comparison belongs to [visual direction](design-direction-review/SKILL.md). Both links lead to the Chinese instructions. These cases document no actual client selection, model score or product result.
+
 ## 作者走查 — 2026-10-26
 
 作者阅读技能后，对每个输入作出下列处理判断。这里记录的是手工推演及其理由；没有启动另一个 Agent，没有将真实客户端的自动选择、截图分析或运行验证冒充已执行。
@@ -36,3 +40,5 @@
 在获准的隔离环境使用匿名或明确可公开的输入，分别测试明确调用和自然描述；保留真正的输出、触发结果与意外行为。覆盖至少一个适用请求和一个相邻但不适用请求；数量随风险选择，不将本表作为固定全量门槛。
 
 评估重点是是否改善决定、保留用户范围和如实区分证据，不仅是输出是否出现某些字词。独立评估需要实际独立执行者；作者不能据本表自称独立复核通过。发现失败后按具体证据修正，不追加没有适用条件的万能禁令。
+
+**Evaluation scope** — The [2026-11-06 visual review](../reviews/2026-11-06-visual-craft.md) has its own scope. The [evaluation procedure](#后续实际评估) distinguishes explicit invocation from automatic selection on natural-language requests and author judgment from independent execution. Outcomes depend on observed behavior, decision quality and respect for the approved scope. Neither keyword matches nor a fixed case count establishes success.

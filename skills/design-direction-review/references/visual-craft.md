@@ -2,6 +2,10 @@
 
 分类：`TEAM_RECOMMENDATION`。仅补充与当前问题相关的判断，不是固定风格、数值、技术栈或完整无障碍清单。
 
+本页配合[视觉方向审阅](../SKILL.md#形成判断)使用。按任务讨论[文字角色与密度](#从任务确定文字角色与密度)，在已有方向内做[局部润色](#在已有方向内润色)。来源及未采用项见[下方说明](#原创归纳的来源与舍弃项)。
+
+**Visual review** — This `TEAM_RECOMMENDATION` supplements [visual direction review](../SKILL.md#形成判断) for [type roles and density](#从任务确定文字角色与密度) by task and for [local refinements](#在已有方向内润色) within an existing direction. It prescribes no style, measurements or technology stack and provides no full accessibility audit. Font loading, rendered output and behavior need their own evidence. The [source notes](#原创归纳的来源与舍弃项) identify the limits of reuse.
+
 ## 从任务确定文字角色与密度
 
 先辨认用户在操作、检索、持续阅读还是被介绍一个产品。同一页面可以包含不同区域，不要求整页套一种密度。依据当前任务判断哪些信息先被看见、哪些需要一起比较；不要为了制造焦点而隐藏必要数据或把所有按钮都弱化。
@@ -28,3 +32,9 @@
 - Interface Design：固定提交 `2f9be3206855bcb2d1d0af262c8bae25cba6658d` 的 [SKILL.md](https://github.com/Dammyjay93/interface-design/blob/2f9be3206855bcb2d1d0af262c8bae25cba6658d/.claude/skills/interface-design/SKILL.md) 全文与根 MIT LICENSE；借鉴产品任务、层级和密度选择的方法，不采用其固定比例、间距、风格禁令、命中区 WCAG 概括、动效数值或专属记录路径。它的产品界面方法不作为营销页或原生平台的统一要求。
 
 外部材料保留原权利。本文件为原创有限归纳，随本技能的 CC BY 4.0 许可提供；链接不表示安装、背书或效果验证。
+
+**Sources and rights** — On 2026-11-06 the review covered the pinned texts above. Impeccable’s full `typeset` and `polish` notes informed type roles, rendering checks and local refinement. Its root license header indicated Apache-2.0. Dependencies were not audited, and fixed metrics, detectors, downloads, hooks and delegation were excluded. The review also covered Interface Design’s full `SKILL.md` and MIT root license. The skill informed the review of product tasks, hierarchy and density. Its formulas, style bans, WCAG target-size summary, motion values and tool-specific record paths were excluded. Its product approach does not prescribe marketing or native UI design.
+
+本包[许可与署名](../SKILL.md#许可与署名--license-and-attribution)只覆盖原创部分。
+
+The package’s [license and attribution](../SKILL.md#许可与署名--license-and-attribution) cover its original synthesis under CC BY 4.0. No external skills, code, tables or assets were copied and no upstream tools were run. Linked material retains its original rights. These references establish no installation, endorsement or measured improvement.
