@@ -2,6 +2,10 @@
 
 分类为 `TEAM_RECOMMENDATION`。适用于交付双方已约定接手人要在 Figma 继续编辑的内容。由项目选择导回方式。本页只记录本次试改，批准版本、权限与整体交接范围见[第 03 章](../docs/03-figma-handoff.md#一个可实施的交接包)。
 
+[接手人试改](../docs/03-figma-handoff.md#导回-figma-后由接手人试改)关注第二位编辑者能否改字、切状态和调整宽度并保留关联。下表三个合成动作均为 `NOT_RUN`，真实证据留在项目内。
+
+**Usage scope** — This `TEAM_RECOMMENDATION` worksheet applies when the recipient needs to keep editing in Figma after reimport. The project chooses the import method. [Chapter 03](../docs/03-figma-handoff.md#一个可实施的交接包) covers the approved version, permissions and handoff scope, while the [second-editor trial](../docs/03-figma-handoff.md#导回-figma-后由接手人试改) covers text edits, button states, resizing and retained bindings. All three synthetic tasks are `NOT_RUN`, and project evidence stays private.
+
 在项目内填入批准源及版本、导回副本与目标节点、接手人、日期，以及预期保留的母组件、变体、变量和模式。选能代表本次交付的小样，先记初始状态，再由另一位编辑者从交接入口完成下表动作。真实文件和节点的证据留在项目内。
 
 | 接手人操作（合成卡片） | 通过该项需要看到什么 | 实际观察与证据（采用时填） | 结果 |

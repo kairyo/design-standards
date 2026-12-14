@@ -4,6 +4,10 @@
 
 阅读顺序：[02 模式选择](../docs/02-exploration.md) → [04 组件与映射](../docs/04-design-systems.md) → [07 操作可访问性](../docs/07-inclusive-design.md) → [08 验收](../docs/08-implementation-acceptance.md)。本文集中维护一个场景，章节与模板引用它，不各自复制状态定义。
 
+本例以新建阅读清单为主线。[F01–F12](#6-待执行验收记录)涵盖纠错、查询未知结果与重提，示例中的状态定义集中在本页。
+
+**Usage scope** — This synthetic Web example follows a reading-list submission through correction, uncertain outcomes and resubmission. [02 Patterns](../docs/02-exploration.md), [04 Components](../docs/04-design-systems.md), [07 Accessibility](../docs/07-inclusive-design.md) and [08 Acceptance](../docs/08-implementation-acceptance.md) share the state definitions on this page. The method is a `TEAM_RECOMMENDATION`, while fields, states, copy and service assumptions are `PROJECT_CHOICE`. [F01–F12](#6-待执行验收记录) remain `NOT_RUN`, with no implementation, screenshot, screen-reader or service-write evidence.
+
 ## 1. Brief 与明确的前提
 
 按 [设计 brief 模板](../templates/design-brief.md)填写：

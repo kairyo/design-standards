@@ -4,6 +4,10 @@
 
 方法参考 [S22](../references/sources.md#s22) 中的落地页受众、流量、主要动作与证据组织思路；下表和合成填写内容为本库原创归纳，不采用固定字体、章节数量、动效或转化保证。已有设计冻结时，仅填写本次允许调整的部分。
 
+下方[主张与证据清单](#2-主张与证据清单)分开记录事实依据与公开许可。合成示例没有验证转化效果。
+
+**Usage scope** — This optional `TEAM_RECOMMENDATION` supplement to the [design brief](design-brief.md) covers authorized work on a new or redesigned landing page. It is unnecessary for ordinary product screens, admin tools, native UI or minor fixes, and a frozen design limits work to approved changes. [S22](../references/sources.md#s22) informs the approach, while brand, promises, structure and measurement remain `PROJECT_CHOICE`. The [claims checklist](#2-主张与证据清单) separates evidence from permission to publish, with no prescribed typography, section count, animation or guarantee of conversion gains.
+
 ## 1. 补充输入
 
 沿用主 brief 的产品事实、版本、品牌、保护范围与决策人，避免维护两份相互矛盾的基础信息。材料已有答案时直接引用，不重复提问；缺项先判断是否阻塞当前工作。

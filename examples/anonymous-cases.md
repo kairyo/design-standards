@@ -2,6 +2,10 @@
 
 以下均为原创合成场景，不对应或披露任何真实项目、事故或实测结果。分类：`TEAM_RECOMMENDATION`；具体方案需项目验证。
 
+六例用于讨论版本批准、窗口变化、状态恢复、截图、token 映射与局部修复的判断边界。案例写法见[第 09 章](../docs/09-reference-library.md#从经验提取方法不泄露案例)。
+
+**Usage scope** — These six synthetic `TEAM_RECOMMENDATION` cases illustrate judgment calls about approval, window changes, state restoration, screenshots, token mapping and local fixes. [Chapter 09](../docs/09-reference-library.md#从经验提取方法不泄露案例) explains how the examples were developed. They describe no real project, incident or test result, and each proposed solution needs project validation.
+
 ## 1. 有节点，不等于有批准版本
 
 接手者收到一个仍可编辑的设计节点链接，看到的内容与交接截图不同。先核对目标版本及批准范围；差异未解释前不自行选择“看起来更新”的一版。经验是把定位、版本与批准分别记录，而不是禁止设计继续迭代。

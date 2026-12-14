@@ -4,6 +4,10 @@
 
 适用于已批准界面向其他窗口形态适配，或整理其主题、组件和原型。对应 [03 交接](../docs/03-figma-handoff.md)、[04 设计系统](../docs/04-design-systems.md)、[05 Apple](../docs/05-apple.md)、[08 验收](../docs/08-implementation-acceptance.md)及现有 [验收模板](../templates/verification-record.md)。其他平台采用通用检查方法，不照搬 Apple 的栏位置或材质。
 
+[N01–N12](#待执行验收)分别查控件用途、材质依赖、点击范围和往返路径等，没有运行证据，结构清单不能证明交互结果。
+
+**Usage scope** — This synthetic `TEAM_RECOMMENDATION` example covers adapting an approved interface or revisiting its themes, components and prototype. [03 Handoff](../docs/03-figma-handoff.md), [04 Design systems](../docs/04-design-systems.md), [05 Apple](../docs/05-apple.md), [08 Acceptance](../docs/08-implementation-acceptance.md) and the [verification worksheet](../templates/verification-record.md) frame the review. The design, names and states are `PROJECT_CHOICE`, and Apple bar positions and materials do not transfer to other platforms. [N01–N12](#待执行验收) cover control roles, material dependencies, hit areas and return paths and remain `NOT_RUN` without interaction evidence.
+
 ## 合成任务
 
 一款阅读应用有资料库列表、插画详情、编辑表单、同步设置和若干确认弹层。宽窗口中列表与详情并列，紧凑窗口中逐级进入。项目允许将部分导航移到侧边，保留列表局部操作、当前条目、编辑草稿和阅读位置；背景可按批准构图延展。既有主题与组件继续复用，不能为适配更换字体或改写正文。

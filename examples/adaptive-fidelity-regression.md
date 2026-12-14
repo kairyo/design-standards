@@ -4,6 +4,10 @@
 
 适用于已有界面向不同可用窗口适配，或修正图片、卡片、分栏后需要复验的任务。相关依据来自本库 [03 章](../docs/03-figma-handoff.md)、[04 章](../docs/04-design-systems.md)、[05 章](../docs/05-apple.md)和 [08 章](../docs/08-implementation-acceptance.md)；不是新的平台官方要求。
 
+[A01–A08](#待执行验收)覆盖图片、滚动提示、相邻布局与状态等风险，全部为 `NOT_RUN`。
+
+**Usage scope** — This synthetic reading-app example covers window changes and regression risks after image, card or column fixes. [03 Handoff](../docs/03-figma-handoff.md), [04 Design systems](../docs/04-design-systems.md), [05 Apple](../docs/05-apple.md) and [08 Acceptance](../docs/08-implementation-acceptance.md) inform the `TEAM_RECOMMENDATION` method. The design is a `PROJECT_CHOICE` with no prescribed dimensions or new platform requirements. [A01–A08](#待执行验收) cover images, scroll cues, adjacent layouts and state, all `NOT_RUN` with no Figma file or product results.
+
 ## 合成任务与保护范围
 
 一款阅读应用有横向推荐集合、下方分类和内容列表，以及分类旁的菜单。详情页使用插画背景承载标题与说明。项目已批准的任务是适配紧凑和宽阔窗口，保留推荐内容、分类/菜单入口及当前选择；图框比例沿用已批准设计，素材等比显示，并按允许的焦点裁剪。

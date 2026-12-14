@@ -2,6 +2,10 @@
 
 用途：在制作候选前统一比较条件。分类：`TEAM_RECOMMENDATION`。复制到项目获准的位置填写，不将项目资料回传本公共仓库。
 
+[第 02 章](../docs/02-exploration.md#brief-是比较方案的共同条件)说明怎样比较候选。下方阅读示例尚未选定方向，也没有实测结果。落地页和视觉方向附页按需选用。
+
+**Usage scope** — This `TEAM_RECOMMENDATION` brief sets common conditions for comparing proposals under [chapter 02](../docs/02-exploration.md#brief-是比较方案的共同条件). The reading example records no selection or test result. The landing-page and visual-direction worksheets are optional. Completed briefs belong in an approved project location outside this public repository.
+
 | 字段 | 应填写的内容 |
 | --- | --- |
 | 任务 | 用户是谁、当前要完成什么、成功的可见结果 |

@@ -2,6 +2,10 @@
 
 本页列出不同审阅问题对应的官方资料。第一组于 2026-10-26 按范围读取，电视专题的读取范围另列。动态网页按读取日记录，使用时针对当前问题与目标平台核对。
 
+本页配合[审阅范围](../SKILL.md#界定本次判断)使用。第一组中的 Apple 和 Android 条目供布局与连续性判断，WCAG 条目限于所读版本与符合性模型。这里只记录查阅依据，不代表 SDK、产品或符合性验证。
+
+**Platform references** — The [review scope](../SKILL.md#界定本次判断) governs use of these dated references. The 2026-10-26 reading covered Apple layout and Duo display, orientation and window conditions, and Android window classes, panes and continuity. These sources establish no universal breakpoints, SDK compatibility or required migration. The initial WCAG 2.2 reading covered version identity and the conformance model only. Later repository readings have their own scope. Individual criteria and product behavior still need separate evidence.
+
 | 问题 | 官方入口 | 本技能的采用边界 |
 | --- | --- | --- |
 | Apple 的布局、可用区域和层级 | [HIG Layout](https://developer.apple.com/design/human-interface-guidelines/layout) | 设计建议，不是跨平台固定尺寸表，也不替代目标 SDK API 核验 |
@@ -14,6 +18,10 @@
 
 以下入口于 2026-11-25 按表中主题读取。先选平台，再选本次要判断的行为。
 
+[电视审阅正文](../SKILL.md#电视上的可见范围与遥控焦点)区分焦点移动与主动操作。系统标签的停焦行为不能推到一般按钮，Android TV 的安全边距示例有差异，实际可见区由设备验证。下表的质量条目不能解决播放左右定位键的来源分歧。
+
+**TV references** — The 2026-11-25 reading supports [TV layout and focus review](../SKILL.md#电视上的可见范围与遥控焦点). Apple’s viewing and safe-area guidance allows room for focus enlargement. Some UIKit tabs select after a brief pause, which does not imply activation of ordinary buttons. Android TV layout examples give different overscan margins, leaving the visible boundary to device checks. D-pad navigation, confirmation and Back depend on context. TV-OV, TV-DP and TV-DB depend on the target tier and features. These entries leave conflicting guidance on left and right seeking unresolved.
+
 | 审阅问题 | 官方入口 | 读取范围与适用条件 |
 | --- | --- | --- |
 | Apple TV 的观看距离与可见区 | [Designing for tvOS](https://developer.apple.com/design/human-interface-guidelines/designing-for-tvos) · [HIG Layout](https://developer.apple.com/design/human-interface-guidelines/layout) | 前者说明观看与输入情境，后者的 tvOS 小节说明主要内容安全区和聚焦放大的间距。 |
@@ -24,3 +32,7 @@
 遇到版本或来源不一致时，报告差异和未验证范围，不靠名称像“官方”、页面日期较新或本机已安装就推定适用。平台设计建议、规范性要求、项目选择和运行观察应分别表述。
 
 本文件无需私人笔记、设计文件或特定工具账户。链接可访问不等于允许复制其图像、代码、字体或其他资产。
+
+本包原创说明按 [CC BY 4.0](../LICENSE) 提供。Apple 各页条款、Android Developers 的 Content License 和 W3C 文档使用规则分别适用于所链资料。
+
+**Rights and evidence** — [CC BY 4.0](../LICENSE) covers the package’s original notes. Apple’s page terms, the Android Developers Content License and W3C document terms apply to their respective sources. Link access grants no right to copy assets. This page needs no private files or tool account. Conflicting versions or guidance remain open questions until verified.

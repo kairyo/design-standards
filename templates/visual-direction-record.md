@@ -2,6 +2,10 @@
 
 分类：`TEAM_RECOMMENDATION`；填写的具体方向与数值为 `PROJECT_CHOICE`。用于跨轮比较、交接或保留有争议的视觉决定。附在 [设计 brief](design-brief.md) 或项目现有设计记录之后，引用已有字段，不重复整份 brief；局部小修可只写受影响行。
 
+[阅读列表示例](#合成填写示例继续阅读列表)分开讨论视觉偏好、动作理解和任务结果，不代表已获批准或已有参与者证据。
+
+**Usage scope** — This optional `TEAM_RECOMMENDATION` worksheet supplements the [design brief](design-brief.md) or an existing project record when comparing rounds, handing off work or documenting disputed choices. Directions and values remain `PROJECT_CHOICE`, and a local fix may need only the affected rows. The [reading-list example](#合成填写示例继续阅读列表) distinguishes preference, comprehension and task outcomes without claiming approval or participant evidence.
+
 | 字段 | 记录什么 |
 | --- | --- |
 | 基准与范围 | brief、设计真相源及版本；探索/局部润色；保留项、获准改动与决定人 |
